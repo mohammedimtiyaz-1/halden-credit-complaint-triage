@@ -1,0 +1,1402 @@
+[
+  {
+    "complaint_id": "8220909",
+    "actual": "Other lending",
+    "prediction": "Vehicle loan",
+    "response": {
+      "text": "Vehicle loan",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.378036257,
+        "prompt_tokens": 423,
+        "prompt_time": 0.030031666,
+        "completion_tokens": 106,
+        "completion_time": 0.109250646,
+        "total_tokens": 529,
+        "total_time": 0.139282312,
+        "completion_tokens_details": {
+          "reasoning_tokens": 95
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "999",
+        "x-ratelimit-remaining-tokens": "7449",
+        "x-ratelimit-reset-requests": "1m26.4s",
+        "x-ratelimit-reset-tokens": "4.132s"
+      },
+      "request_id": "req_01m9f8k4csetqswm53yvg3b1fm",
+      "cache_key": "878d313930270842f1c53f241341ad938cb935f49c2a31fba0517cb1adf4521a",
+      "attempt_id": 1,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7979471",
+    "actual": "Bank and transfers",
+    "prediction": "Bank and transfers",
+    "response": {
+      "text": "Bank and transfers",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.251596167,
+        "prompt_tokens": 491,
+        "prompt_time": 0.156304965,
+        "completion_tokens": 54,
+        "completion_time": 0.05860333,
+        "total_tokens": 545,
+        "total_time": 0.214908295,
+        "completion_tokens_details": {
+          "reasoning_tokens": 42
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "998",
+        "x-ratelimit-remaining-tokens": "6934",
+        "x-ratelimit-reset-requests": "2m52.8s",
+        "x-ratelimit-reset-tokens": "7.995s"
+      },
+      "request_id": "req_01m9f8k507emp8jt6tcwswj44s",
+      "cache_key": "10bae2bfd9f5d2cc0785b10ca3308cf03afc14149bdc0fe530018642931a98d4",
+      "attempt_id": 2,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8662223",
+    "actual": "Bank and transfers",
+    "prediction": "Bank and transfers",
+    "response": {
+      "text": "Bank and transfers",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.250713111,
+        "prompt_tokens": 361,
+        "prompt_time": 0.025149514,
+        "completion_tokens": 66,
+        "completion_time": 0.077427117,
+        "total_tokens": 427,
+        "total_time": 0.102576631,
+        "completion_tokens_details": {
+          "reasoning_tokens": 54
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "997",
+        "x-ratelimit-remaining-tokens": "6613",
+        "x-ratelimit-reset-requests": "4m19.2s",
+        "x-ratelimit-reset-tokens": "10.402s"
+      },
+      "request_id": "req_01m9f8k5heeptrbf2dmb6p0n2p",
+      "cache_key": "c884a8d22e0f0c2cfff45befda39355355ea47ce66ee3d198762ab2046b370a1",
+      "attempt_id": 3,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7975370",
+    "actual": "Debt collection",
+    "prediction": "Credit reporting",
+    "response": {
+      "text": "Credit reporting",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.159586185,
+        "prompt_tokens": 497,
+        "prompt_time": 0.046186131,
+        "completion_tokens": 58,
+        "completion_time": 0.063864505,
+        "total_tokens": 555,
+        "total_time": 0.110050636,
+        "completion_tokens_details": {
+          "reasoning_tokens": 47
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "996",
+        "x-ratelimit-remaining-tokens": "6086",
+        "x-ratelimit-reset-requests": "5m45.6s",
+        "x-ratelimit-reset-tokens": "14.354s"
+      },
+      "request_id": "req_01m9f8k5z9em9agj09fzdsjg58",
+      "cache_key": "956c5632d0f78608c2f30cda093c0c6a4ac70f6f9ec0b016ba21d5ee6db1c39b",
+      "attempt_id": 4,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7948996",
+    "actual": "Mortgage",
+    "prediction": "Mortgage",
+    "response": {
+      "text": "Mortgage",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.251375032,
+        "prompt_tokens": 468,
+        "prompt_time": 0.043439014,
+        "completion_tokens": 59,
+        "completion_time": 0.063439076,
+        "total_tokens": 527,
+        "total_time": 0.10687809,
+        "completion_tokens_details": {
+          "reasoning_tokens": 49
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "995",
+        "x-ratelimit-remaining-tokens": "5630",
+        "x-ratelimit-reset-requests": "7m12s",
+        "x-ratelimit-reset-tokens": "17.775s"
+      },
+      "request_id": "req_01m9f8k6apec1smn7tktv5mpxk",
+      "cache_key": "8bb0ae2ec99683784df07e14d9b7df3a23a6bcd2da81b471477e4be3646066ae",
+      "attempt_id": 5,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8140998",
+    "actual": "Credit reporting",
+    "prediction": "Credit reporting",
+    "response": {
+      "text": "Credit reporting",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.388073161,
+        "prompt_tokens": 308,
+        "prompt_time": 0.021988912,
+        "completion_tokens": 113,
+        "completion_time": 0.124283515,
+        "total_tokens": 421,
+        "total_time": 0.146272427,
+        "completion_tokens_details": {
+          "reasoning_tokens": 102
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "994",
+        "x-ratelimit-remaining-tokens": "5321",
+        "x-ratelimit-reset-requests": "8m38.4s",
+        "x-ratelimit-reset-tokens": "20.092s"
+      },
+      "request_id": "req_01m9f8k6rmeny8bbvagp2syvzz",
+      "cache_key": "edea70a80d91dcffe7cd7d2b0fcd7779fb86ae25c0d9f8e86b8e3091a3c9f195",
+      "attempt_id": 6,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7719489",
+    "actual": "Credit reporting",
+    "prediction": "Credit reporting",
+    "response": {
+      "text": "Credit reporting",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.250920488,
+        "prompt_tokens": 385,
+        "prompt_time": 0.024348937,
+        "completion_tokens": 35,
+        "completion_time": 0.035739202,
+        "total_tokens": 420,
+        "total_time": 0.060088139,
+        "completion_tokens_details": {
+          "reasoning_tokens": 24
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "993",
+        "x-ratelimit-remaining-tokens": "4881",
+        "x-ratelimit-reset-requests": "10m4.8s",
+        "x-ratelimit-reset-tokens": "23.392s"
+      },
+      "request_id": "req_01m9f8k7bjezwa5v2ca4dx2wqh",
+      "cache_key": "588cc0814e9b35ef7c1c9058844f41c16dc02dff24439e79ec40cae08d8021a5",
+      "attempt_id": 7,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7604816",
+    "actual": "Vehicle loan",
+    "prediction": "Vehicle loan",
+    "response": {
+      "text": "Vehicle loan",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.387456865,
+        "prompt_tokens": 336,
+        "prompt_time": 0.031139188,
+        "completion_tokens": 98,
+        "completion_time": 0.102401336,
+        "total_tokens": 434,
+        "total_time": 0.133540524,
+        "completion_tokens_details": {
+          "reasoning_tokens": 87
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "992",
+        "x-ratelimit-remaining-tokens": "4561",
+        "x-ratelimit-reset-requests": "11m31.2s",
+        "x-ratelimit-reset-tokens": "25.792s"
+      },
+      "request_id": "req_01m9f8k7qmewx94dfbk9r37zqq",
+      "cache_key": "78baa61066a07a5193708948f274bcd43db95a55d4dd26e365bfeb001ec03f30",
+      "attempt_id": 8,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8314312",
+    "actual": "Bank and transfers",
+    "prediction": "INVALID",
+    "response": {
+      "text": "",
+      "finish_reason": "length",
+      "usage": {
+        "queue_time": 0.376623223,
+        "prompt_tokens": 317,
+        "prompt_time": 0.01925314,
+        "completion_tokens": 128,
+        "completion_time": 0.132879306,
+        "total_tokens": 445,
+        "total_time": 0.152132446,
+        "completion_tokens_details": {
+          "reasoning_tokens": 126
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "991",
+        "x-ratelimit-remaining-tokens": "4301",
+        "x-ratelimit-reset-requests": "12m57.599s",
+        "x-ratelimit-reset-tokens": "27.742s"
+      },
+      "request_id": "req_01m9f8k8aze1nr844qxtj7ds1k",
+      "cache_key": "7dd81f62c752269886ada61c72667024025760b85fe6643ad870c8df85b1c3ac",
+      "attempt_id": 9,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8182844",
+    "actual": "Mortgage",
+    "prediction": "Mortgage",
+    "response": {
+      "text": "Mortgage",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.318372138,
+        "prompt_tokens": 430,
+        "prompt_time": 0.022152995,
+        "completion_tokens": 66,
+        "completion_time": 0.067385905,
+        "total_tokens": 496,
+        "total_time": 0.0895389,
+        "completion_tokens_details": {
+          "reasoning_tokens": 56
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "990",
+        "x-ratelimit-remaining-tokens": "3750",
+        "x-ratelimit-reset-requests": "14m24s",
+        "x-ratelimit-reset-tokens": "31.875s"
+      },
+      "request_id": "req_01m9f8k8y4ehe8pvksnwc2z7t9",
+      "cache_key": "001d92a42b9a0c49ca946d2def29c76208cb225cddafc36c4fa63f908e11c13d",
+      "attempt_id": 10,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8542974",
+    "actual": "Credit reporting",
+    "prediction": "INVALID",
+    "response": {
+      "text": "",
+      "finish_reason": "length",
+      "usage": {
+        "queue_time": 0.316960501,
+        "prompt_tokens": 589,
+        "prompt_time": 0.036994013,
+        "completion_tokens": 128,
+        "completion_time": 0.137100462,
+        "total_tokens": 717,
+        "total_time": 0.174094475,
+        "completion_tokens_details": {
+          "reasoning_tokens": 126
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "989",
+        "x-ratelimit-remaining-tokens": "3160",
+        "x-ratelimit-reset-requests": "15m50.4s",
+        "x-ratelimit-reset-tokens": "36.3s"
+      },
+      "request_id": "req_01m9f8k9dkejaa6hpw7zst5eq2",
+      "cache_key": "9a8f3869b40fb8100f94b97012e18b8d5916889167f7c9e0b5ff735bfd07e449",
+      "attempt_id": 11,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8101118",
+    "actual": "Student loan",
+    "prediction": "Student loan",
+    "response": {
+      "text": "Student loan",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.434098699,
+        "prompt_tokens": 494,
+        "prompt_time": 0.253086639,
+        "completion_tokens": 53,
+        "completion_time": 0.057910028,
+        "total_tokens": 547,
+        "total_time": 0.310996667,
+        "completion_tokens_details": {
+          "reasoning_tokens": 42
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "988",
+        "x-ratelimit-remaining-tokens": "2615",
+        "x-ratelimit-reset-requests": "17m16.8s",
+        "x-ratelimit-reset-tokens": "40.387s"
+      },
+      "request_id": "req_01m9f8k9zqe238qyft83qcsjnx",
+      "cache_key": "cd9dd0302bd46c53f3bf021837a523d848f756b4ad02be2bb1111fdd31789890",
+      "attempt_id": 12,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8390791",
+    "actual": "Other lending",
+    "prediction": "Other lending",
+    "response": {
+      "text": "Other lending",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.32635138,
+        "prompt_tokens": 453,
+        "prompt_time": 0.047218093,
+        "completion_tokens": 96,
+        "completion_time": 0.115660022,
+        "total_tokens": 549,
+        "total_time": 0.162878115,
+        "completion_tokens_details": {
+          "reasoning_tokens": 85
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "987",
+        "x-ratelimit-remaining-tokens": "2231",
+        "x-ratelimit-reset-requests": "18m43.2s",
+        "x-ratelimit-reset-tokens": "43.267s"
+      },
+      "request_id": "req_01m9f8kawhe43r311z8nbxjg5v",
+      "cache_key": "e181dc2f273101978aa2ba5a9c38233f1526252aa770e356ce64b73d0b799fc1",
+      "attempt_id": 13,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8581846",
+    "actual": "Mortgage",
+    "prediction": "Mortgage",
+    "response": {
+      "text": "Mortgage",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.177427086,
+        "prompt_tokens": 534,
+        "prompt_time": 0.079593719,
+        "completion_tokens": 52,
+        "completion_time": 0.058883926,
+        "total_tokens": 586,
+        "total_time": 0.138477645,
+        "completion_tokens_details": {
+          "reasoning_tokens": 42
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "986",
+        "x-ratelimit-remaining-tokens": "1750",
+        "x-ratelimit-reset-requests": "20m9.6s",
+        "x-ratelimit-reset-tokens": "46.875s"
+      },
+      "request_id": "req_01m9f8kbedev1tfdaka3434z9w",
+      "cache_key": "5a89568bab18d2773ddf3870b59830d7d477a46e9fafe2a56ecb7f8a4ac12792",
+      "attempt_id": 14,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8647566",
+    "actual": "Debt collection",
+    "prediction": "Debt collection",
+    "response": {
+      "text": "Debt collection",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.262243114,
+        "prompt_tokens": 531,
+        "prompt_time": 0.0473884,
+        "completion_tokens": 55,
+        "completion_time": 0.060456096,
+        "total_tokens": 586,
+        "total_time": 0.107844496,
+        "completion_tokens_details": {
+          "reasoning_tokens": 44
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "985",
+        "x-ratelimit-remaining-tokens": "1220",
+        "x-ratelimit-reset-requests": "21m36s",
+        "x-ratelimit-reset-tokens": "50.85s"
+      },
+      "request_id": "req_01m9f8kbtyeacs9zbfwdaq32j8",
+      "cache_key": "11fd4e2b27f55c2f541d8e8e23d0f7f0bd14101d58f73060296efd2b70eae720",
+      "attempt_id": 15,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8285256",
+    "actual": "Student loan",
+    "prediction": "Student loan",
+    "response": {
+      "text": "Student loan",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.266706567,
+        "prompt_tokens": 350,
+        "prompt_time": 0.032644547,
+        "completion_tokens": 95,
+        "completion_time": 0.109794431,
+        "total_tokens": 445,
+        "total_time": 0.142438978,
+        "completion_tokens_details": {
+          "reasoning_tokens": 84
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "984",
+        "x-ratelimit-remaining-tokens": "832",
+        "x-ratelimit-reset-requests": "23m2.4s",
+        "x-ratelimit-reset-tokens": "53.76s"
+      },
+      "request_id": "req_01m9f8kc90er8t7xqkf8drg882",
+      "cache_key": "a79614f46ba9084b45197fcdaa48e731745af089eba16ea6d0c4f55f839003d2",
+      "attempt_id": 16,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8469734",
+    "actual": "Other lending",
+    "prediction": "Credit reporting",
+    "response": {
+      "text": "Credit reporting",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.369542603,
+        "prompt_tokens": 456,
+        "prompt_time": 0.229260367,
+        "completion_tokens": 107,
+        "completion_time": 0.119786221,
+        "total_tokens": 563,
+        "total_time": 0.349046588,
+        "completion_tokens_details": {
+          "reasoning_tokens": 96
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "983",
+        "x-ratelimit-remaining-tokens": "336",
+        "x-ratelimit-reset-requests": "24m28.8s",
+        "x-ratelimit-reset-tokens": "57.48s"
+      },
+      "request_id": "req_01m9f8kcrjesjsapfah5e1rbq1",
+      "cache_key": "9365e2d3267f8271173a53a0d3c785ce17697a98654261e5e8c539ed0e161bdf",
+      "attempt_id": 17,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8325788",
+    "actual": "Bank and transfers",
+    "prediction": "Bank and transfers",
+    "response": {
+      "text": "Bank and transfers",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.051937619,
+        "prompt_tokens": 315,
+        "prompt_time": 0.019491349,
+        "completion_tokens": 78,
+        "completion_time": 0.085802769,
+        "total_tokens": 393,
+        "total_time": 0.105294118,
+        "completion_tokens_details": {
+          "reasoning_tokens": 66
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "982",
+        "x-ratelimit-remaining-tokens": "71",
+        "x-ratelimit-reset-requests": "25m55.199s",
+        "x-ratelimit-reset-tokens": "59.467s"
+      },
+      "request_id": "req_01m9f8kdhkeh29zdwaepz29p8d",
+      "cache_key": "a959b935144f817b7a737143f36401ac92799d9de740dfd8d0160551ff612edc",
+      "attempt_id": 18,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7486842",
+    "actual": "Mortgage",
+    "prediction": "Mortgage",
+    "response": {
+      "text": "Mortgage",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.285440367,
+        "prompt_tokens": 431,
+        "prompt_time": 0.028207387,
+        "completion_tokens": 44,
+        "completion_time": 0.045803559,
+        "total_tokens": 475,
+        "total_time": 0.074010946,
+        "completion_tokens_details": {
+          "reasoning_tokens": 34
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "981",
+        "x-ratelimit-remaining-tokens": "7308",
+        "x-ratelimit-reset-requests": "27m21.6s",
+        "x-ratelimit-reset-tokens": "5.189s"
+      },
+      "request_id": "req_01m9f8n6ewee2vp23h0enfyg62",
+      "cache_key": "3fd35881dba33277befe85e19254ecc2c49dc40d39e881fb7206a6c4a7bc1b8a",
+      "attempt_id": 20,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7785759",
+    "actual": "Vehicle loan",
+    "prediction": "INVALID",
+    "response": {
+      "text": "",
+      "finish_reason": "length",
+      "usage": {
+        "queue_time": 0.31771364,
+        "prompt_tokens": 328,
+        "prompt_time": 0.017102604,
+        "completion_tokens": 128,
+        "completion_time": 0.129436248,
+        "total_tokens": 456,
+        "total_time": 0.146538852,
+        "completion_tokens_details": {
+          "reasoning_tokens": 120
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "980",
+        "x-ratelimit-remaining-tokens": "6975",
+        "x-ratelimit-reset-requests": "28m48s",
+        "x-ratelimit-reset-tokens": "7.687s"
+      },
+      "request_id": "req_01m9f8n6wmennvh4ndj7xfatk7",
+      "cache_key": "87cfd377da999f261424a995a6958209a6940538f284eb154ffdd4d868679206",
+      "attempt_id": 21,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8539316",
+    "actual": "Student loan",
+    "prediction": "Student loan",
+    "response": {
+      "text": "Student loan",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.473957968,
+        "prompt_tokens": 643,
+        "prompt_time": 0.141558842,
+        "completion_tokens": 53,
+        "completion_time": 0.054409856,
+        "total_tokens": 696,
+        "total_time": 0.195968698,
+        "completion_tokens_details": {
+          "reasoning_tokens": 42
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "979",
+        "x-ratelimit-remaining-tokens": "6266",
+        "x-ratelimit-reset-requests": "30m14.4s",
+        "x-ratelimit-reset-tokens": "13.004s"
+      },
+      "request_id": "req_01m9f8n7dte3cvyqeaa7phwtmp",
+      "cache_key": "bf00eb0cd3409299c87234bec3a5c58356275af05840cfeee762e706f0cc23c2",
+      "attempt_id": 22,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8376247",
+    "actual": "Vehicle loan",
+    "prediction": "Credit reporting",
+    "response": {
+      "text": "Credit reporting",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.289455343,
+        "prompt_tokens": 393,
+        "prompt_time": 0.042825781,
+        "completion_tokens": 75,
+        "completion_time": 0.079429477,
+        "total_tokens": 468,
+        "total_time": 0.122255258,
+        "completion_tokens_details": {
+          "reasoning_tokens": 64
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "978",
+        "x-ratelimit-remaining-tokens": "5935",
+        "x-ratelimit-reset-requests": "31m40.8s",
+        "x-ratelimit-reset-tokens": "15.487s"
+      },
+      "request_id": "req_01m9f8n86fefzbg8ybg5fn74ff",
+      "cache_key": "706b2dcf81dea9f54605c6f5a2c8fb5a811b8d766d7630665963d4327b4c8e1b",
+      "attempt_id": 23,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8209824",
+    "actual": "Vehicle loan",
+    "prediction": "Vehicle loan",
+    "response": {
+      "text": "Vehicle loan",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.414952855,
+        "prompt_tokens": 520,
+        "prompt_time": 0.078706846,
+        "completion_tokens": 117,
+        "completion_time": 0.126144283,
+        "total_tokens": 637,
+        "total_time": 0.204851129,
+        "completion_tokens_details": {
+          "reasoning_tokens": 106
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "977",
+        "x-ratelimit-remaining-tokens": "5395",
+        "x-ratelimit-reset-requests": "33m7.2s",
+        "x-ratelimit-reset-tokens": "19.537s"
+      },
+      "request_id": "req_01m9f8n8p8egssq85rprp1r70w",
+      "cache_key": "c6a75f2f730c98639d4a74365560f4604abe7d77013207e988da71a600e46e9f",
+      "attempt_id": 24,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7506005",
+    "actual": "Student loan",
+    "prediction": "Student loan",
+    "response": {
+      "text": "Student loan",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.365707032,
+        "prompt_tokens": 396,
+        "prompt_time": 0.021602802,
+        "completion_tokens": 34,
+        "completion_time": 0.036058124,
+        "total_tokens": 430,
+        "total_time": 0.057660926,
+        "completion_tokens_details": {
+          "reasoning_tokens": 23
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "976",
+        "x-ratelimit-remaining-tokens": "7497",
+        "x-ratelimit-reset-requests": "34m33.6s",
+        "x-ratelimit-reset-tokens": "3.772s"
+      },
+      "request_id": "req_01m9f8q22wexxtrty9k53epam0",
+      "cache_key": "9e3812d1027fea2ef416298fae431ec432ce5f99caceb2916a71da2ec802e049",
+      "attempt_id": 25,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7560757",
+    "actual": "Cards",
+    "prediction": "Cards",
+    "response": {
+      "text": "Cards",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.28769308,
+        "prompt_tokens": 1330,
+        "prompt_time": 0.070858194,
+        "completion_tokens": 56,
+        "completion_time": 0.058153288,
+        "total_tokens": 1386,
+        "total_time": 0.129011482,
+        "completion_tokens_details": {
+          "reasoning_tokens": 46
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "975",
+        "x-ratelimit-remaining-tokens": "6234",
+        "x-ratelimit-reset-requests": "36m0s",
+        "x-ratelimit-reset-tokens": "13.245s"
+      },
+      "request_id": "req_01m9f8q2kver2v482e8m9j26pn",
+      "cache_key": "674c9e1e51347b5e881cc880d3ed2964a16f030ced8923dcafc8bd299ac5092f",
+      "attempt_id": 26,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8582018",
+    "actual": "Cards",
+    "prediction": "Cards",
+    "response": {
+      "text": "Cards",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.317617876,
+        "prompt_tokens": 452,
+        "prompt_time": 0.029984398,
+        "completion_tokens": 44,
+        "completion_time": 0.047445267,
+        "total_tokens": 496,
+        "total_time": 0.077429665,
+        "completion_tokens_details": {
+          "reasoning_tokens": 34
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "974",
+        "x-ratelimit-remaining-tokens": "5774",
+        "x-ratelimit-reset-requests": "37m26.4s",
+        "x-ratelimit-reset-tokens": "16.695s"
+      },
+      "request_id": "req_01m9f8q34veq6t5cgktpk3azs5",
+      "cache_key": "ba6e266b14e4eeaa151d943e9f5acc1ed1127443f59841bd8227c9d3007651c7",
+      "attempt_id": 27,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8251152",
+    "actual": "Debt collection",
+    "prediction": "Debt collection",
+    "response": {
+      "text": "Debt collection",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.322159229,
+        "prompt_tokens": 315,
+        "prompt_time": 0.053280954,
+        "completion_tokens": 82,
+        "completion_time": 0.090076612,
+        "total_tokens": 397,
+        "total_time": 0.143357566,
+        "completion_tokens_details": {
+          "reasoning_tokens": 71
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "973",
+        "x-ratelimit-remaining-tokens": "5479",
+        "x-ratelimit-reset-requests": "38m52.8s",
+        "x-ratelimit-reset-tokens": "18.907s"
+      },
+      "request_id": "req_01m9f8q3m3edta1acy4cqx1trv",
+      "cache_key": "e4af1868ce4c04001c9fe1c481949decaec6a2f926067f5077bd059806b902aa",
+      "attempt_id": 28,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7724440",
+    "actual": "Cards",
+    "prediction": "Credit reporting",
+    "response": {
+      "text": "Credit reporting",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.377825604,
+        "prompt_tokens": 516,
+        "prompt_time": 0.030903169,
+        "completion_tokens": 58,
+        "completion_time": 0.061909428,
+        "total_tokens": 574,
+        "total_time": 0.092812597,
+        "completion_tokens_details": {
+          "reasoning_tokens": 47
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "972",
+        "x-ratelimit-remaining-tokens": "4952",
+        "x-ratelimit-reset-requests": "40m19.2s",
+        "x-ratelimit-reset-tokens": "22.86s"
+      },
+      "request_id": "req_01m9f8q46depqvg1wxsrw3zwbj",
+      "cache_key": "8ec9ca3e55d0ef20407f1b26ef44f6dec7a86dc6a17c6f3cc6fbe4ee0d8e7db4",
+      "attempt_id": 29,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8513116",
+    "actual": "Cards",
+    "prediction": "Cards",
+    "response": {
+      "text": "Cards",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.399289614,
+        "prompt_tokens": 413,
+        "prompt_time": 0.062368607,
+        "completion_tokens": 49,
+        "completion_time": 0.049833202,
+        "total_tokens": 462,
+        "total_time": 0.112201809,
+        "completion_tokens_details": {
+          "reasoning_tokens": 39
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "971",
+        "x-ratelimit-remaining-tokens": "7486",
+        "x-ratelimit-reset-requests": "41m45.6s",
+        "x-ratelimit-reset-tokens": "3.855s"
+      },
+      "request_id": "req_01m9f8rxmfevzae4qczy6r2qna",
+      "cache_key": "61f8f03a29a52eda4e951b908dd5914605b10ab6c7803ae4c7d3dcb3e8f8fddd",
+      "attempt_id": 31,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7932057",
+    "actual": "Student loan",
+    "prediction": "Student loan",
+    "response": {
+      "text": "Student loan",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.048118411,
+        "prompt_tokens": 591,
+        "prompt_time": 0.028753157,
+        "completion_tokens": 59,
+        "completion_time": 0.060552727,
+        "total_tokens": 650,
+        "total_time": 0.089305884,
+        "completion_tokens_details": {
+          "reasoning_tokens": 48
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "969",
+        "x-ratelimit-remaining-tokens": "6490",
+        "x-ratelimit-reset-requests": "44m38.4s",
+        "x-ratelimit-reset-tokens": "11.325s"
+      },
+      "request_id": "req_01m9f8ry6wey0agag5z3t92m0t",
+      "cache_key": "5e4c64cdf5e195fa15fee9e225394ee3fb1f8ac65bdbe7562049ea85f2e1e82b",
+      "attempt_id": 32,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8513161",
+    "actual": "Credit reporting",
+    "prediction": "Credit reporting",
+    "response": {
+      "text": "Credit reporting",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.386801501,
+        "prompt_tokens": 448,
+        "prompt_time": 0.023083602,
+        "completion_tokens": 53,
+        "completion_time": 0.053957737,
+        "total_tokens": 501,
+        "total_time": 0.077041339,
+        "completion_tokens_details": {
+          "reasoning_tokens": 42
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "967",
+        "x-ratelimit-remaining-tokens": "5903",
+        "x-ratelimit-reset-requests": "47m31.2s",
+        "x-ratelimit-reset-tokens": "15.727s"
+      },
+      "request_id": "req_01m9f8rzr4ewavg43j4kggf1hh",
+      "cache_key": "c049a9a97d5cb7c4248b848d2613156f0fcf42359caef58c9d9e2e65a7f8a441",
+      "attempt_id": 34,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8488920",
+    "actual": "Other lending",
+    "prediction": "INVALID",
+    "response": {
+      "text": "",
+      "finish_reason": "length",
+      "usage": {
+        "queue_time": 0.304317652,
+        "prompt_tokens": 584,
+        "prompt_time": 0.031623361,
+        "completion_tokens": 128,
+        "completion_time": 0.128782074,
+        "total_tokens": 712,
+        "total_time": 0.160405435,
+        "completion_tokens_details": {
+          "reasoning_tokens": 126
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "966",
+        "x-ratelimit-remaining-tokens": "7313",
+        "x-ratelimit-reset-requests": "48m57.6s",
+        "x-ratelimit-reset-tokens": "5.152s"
+      },
+      "request_id": "req_01m9f8ts6qertb1s68xhvsjs6f",
+      "cache_key": "05384acb50283b1e842d25451b3a2480dac1a93036f1a5b7e8fa52530fd8cf5a",
+      "attempt_id": 35,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8296169",
+    "actual": "Bank and transfers",
+    "prediction": "Bank and transfers",
+    "response": {
+      "text": "Bank and transfers",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.408160044,
+        "prompt_tokens": 377,
+        "prompt_time": 0.022374028,
+        "completion_tokens": 73,
+        "completion_time": 0.073489553,
+        "total_tokens": 450,
+        "total_time": 0.095863581,
+        "completion_tokens_details": {
+          "reasoning_tokens": 61
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "964",
+        "x-ratelimit-remaining-tokens": "6522",
+        "x-ratelimit-reset-requests": "51m50.399s",
+        "x-ratelimit-reset-tokens": "11.085s"
+      },
+      "request_id": "req_01m9f8tssce72v4ykmkw5wsf6f",
+      "cache_key": "305077658db2539a627ad236356455cd94f96d8a353f7712920239fc14f587a7",
+      "attempt_id": 37,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8178508",
+    "actual": "Cards",
+    "prediction": "Cards",
+    "response": {
+      "text": "Cards",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.384975942,
+        "prompt_tokens": 448,
+        "prompt_time": 0.027049111,
+        "completion_tokens": 64,
+        "completion_time": 0.069319337,
+        "total_tokens": 512,
+        "total_time": 0.096368448,
+        "completion_tokens_details": {
+          "reasoning_tokens": 54
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "962",
+        "x-ratelimit-remaining-tokens": "5639",
+        "x-ratelimit-reset-requests": "54m43.2s",
+        "x-ratelimit-reset-tokens": "17.707s"
+      },
+      "request_id": "req_01m9f8ttchec7retegxx9k2x2w",
+      "cache_key": "9df101876d92f26e4e87813cea24bd6ca976f6ea0b4dd6a8fb9cb1c0d22360a8",
+      "attempt_id": 39,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7644182",
+    "actual": "Vehicle loan",
+    "prediction": "INVALID",
+    "response": {
+      "text": "",
+      "finish_reason": "length",
+      "usage": {
+        "queue_time": 0.317323324,
+        "prompt_tokens": 340,
+        "prompt_time": 0.020861,
+        "completion_tokens": 128,
+        "completion_time": 0.130930675,
+        "total_tokens": 468,
+        "total_time": 0.151791675,
+        "completion_tokens_details": {
+          "reasoning_tokens": 126
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "961",
+        "x-ratelimit-remaining-tokens": "7532",
+        "x-ratelimit-reset-requests": "56m9.6s",
+        "x-ratelimit-reset-tokens": "3.51s"
+      },
+      "request_id": "req_01m9f8wms1e3y8d6qwjzdvsrw0",
+      "cache_key": "2e3d8ced1d323be62de63885330c77beacc49704d7b04a2cddee27549c7641d3",
+      "attempt_id": 40,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8588933",
+    "actual": "Debt collection",
+    "prediction": "Debt collection",
+    "response": {
+      "text": "Debt collection",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.286283989,
+        "prompt_tokens": 506,
+        "prompt_time": 0.025994785,
+        "completion_tokens": 125,
+        "completion_time": 0.129179535,
+        "total_tokens": 631,
+        "total_time": 0.15517432,
+        "completion_tokens_details": {
+          "reasoning_tokens": 114
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "959",
+        "x-ratelimit-remaining-tokens": "6644",
+        "x-ratelimit-reset-requests": "59m2.4s",
+        "x-ratelimit-reset-tokens": "10.17s"
+      },
+      "request_id": "req_01m9f8wnaeedv963zwfhjyzw5e",
+      "cache_key": "b9fbbad7de491c87314293674f5f6cbd383e50112e287098043764c3e6e4a813",
+      "attempt_id": 42,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8166443",
+    "actual": "Credit reporting",
+    "prediction": "Credit reporting",
+    "response": {
+      "text": "Credit reporting",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.376564233,
+        "prompt_tokens": 360,
+        "prompt_time": 0.02225022,
+        "completion_tokens": 106,
+        "completion_time": 0.112551217,
+        "total_tokens": 466,
+        "total_time": 0.134801437,
+        "completion_tokens_details": {
+          "reasoning_tokens": 95
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "957",
+        "x-ratelimit-remaining-tokens": "5483",
+        "x-ratelimit-reset-requests": "1h1m55.2s",
+        "x-ratelimit-reset-tokens": "18.877s"
+      },
+      "request_id": "req_01m9f8wntweqvabchdrskjnq4r",
+      "cache_key": "fad02ca96e5e20aaff015c4e74d9687896a6f08b50a61e83811b02946f7b010f",
+      "attempt_id": 44,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7714961",
+    "actual": "Mortgage",
+    "prediction": "Mortgage",
+    "response": {
+      "text": "Mortgage",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.402262361,
+        "prompt_tokens": 910,
+        "prompt_time": 0.074943411,
+        "completion_tokens": 52,
+        "completion_time": 0.054376565,
+        "total_tokens": 962,
+        "total_time": 0.129319976,
+        "completion_tokens_details": {
+          "reasoning_tokens": 42
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "955",
+        "x-ratelimit-remaining-tokens": "6576",
+        "x-ratelimit-reset-requests": "1h4m48s",
+        "x-ratelimit-reset-tokens": "10.68s"
+      },
+      "request_id": "req_01m9f8ygbqe1ns7bvkvyskrrvm",
+      "cache_key": "50362ce161a0522ce4642b8b6778a9da3f443467b161fde0fe799b6e5e44dc80",
+      "attempt_id": 46,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7634675",
+    "actual": "Other lending",
+    "prediction": "Debt collection",
+    "response": {
+      "text": "Debt collection",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.263220237,
+        "prompt_tokens": 352,
+        "prompt_time": 0.021133638,
+        "completion_tokens": 60,
+        "completion_time": 0.063582712,
+        "total_tokens": 412,
+        "total_time": 0.08471635,
+        "completion_tokens_details": {
+          "reasoning_tokens": 49
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "954",
+        "x-ratelimit-remaining-tokens": "6244",
+        "x-ratelimit-reset-requests": "1h6m14.4s",
+        "x-ratelimit-reset-tokens": "13.17s"
+      },
+      "request_id": "req_01m9f8ygz8es9957ynx1wvp50s",
+      "cache_key": "030526a1030ebb456ede081ed2a4dbf72a102d2b8234a0c4744d2dacb31dbe7f",
+      "attempt_id": 47,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7968097",
+    "actual": "Debt collection",
+    "prediction": "Debt collection",
+    "response": {
+      "text": "Debt collection",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.250587701,
+        "prompt_tokens": 693,
+        "prompt_time": 0.042495844,
+        "completion_tokens": 58,
+        "completion_time": 0.060518027,
+        "total_tokens": 751,
+        "total_time": 0.103013871,
+        "completion_tokens_details": {
+          "reasoning_tokens": 47
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "952",
+        "x-ratelimit-remaining-tokens": "4951",
+        "x-ratelimit-reset-requests": "1h9m7.2s",
+        "x-ratelimit-reset-tokens": "22.867s"
+      },
+      "request_id": "req_01m9f8yhd3ea3tavtd8xtxedz3",
+      "cache_key": "960030cb7c4a5205da8d5f7ddd84866682198fee9db5f081bc91e38f56b773d6",
+      "attempt_id": 49,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  }
+]

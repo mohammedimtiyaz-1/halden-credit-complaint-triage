@@ -1,0 +1,21 @@
+{
+  "router_provider": "groq",
+  "screen_provider": "groq",
+  "attack_inputs_confirmed_by": null,
+  "providers": {
+    "gemini": {
+      "model": null,
+      "requests_per_day": null,
+      "requests_per_minute": null,
+      "limits_checked_on": null,
+      "free_tier_confirmed": false
+    },
+    "groq": {
+      "model": null,
+      "requests_per_day": null,
+      "requests_per_minute": null,
+      "limits_checked_on": null,
+      "free_tier_confirmed": false
+    }
+  }
+}

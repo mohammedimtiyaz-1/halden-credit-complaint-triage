@@ -1,0 +1,1442 @@
+[
+  {
+    "complaint_id": "8220909",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.385624113,
+        "prompt_tokens": 346,
+        "prompt_time": 0.028401498,
+        "completion_tokens": 67,
+        "completion_time": 0.069275671,
+        "total_tokens": 413,
+        "total_time": 0.097677169,
+        "completion_tokens_details": {
+          "reasoning_tokens": 57
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "941",
+        "x-ratelimit-remaining-tokens": "7526",
+        "x-ratelimit-reset-requests": "1h24m57.599s",
+        "x-ratelimit-reset-tokens": "3.554s"
+      },
+      "request_id": "req_01m9f9432jefftszsypsbrnqn5",
+      "cache_key": "cc283a5fde303362fbd533d3092856bcf116115211779b1a24aa482152933929",
+      "attempt_id": 61,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7979471",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.382688549,
+        "prompt_tokens": 414,
+        "prompt_time": 0.024990172,
+        "completion_tokens": 57,
+        "completion_time": 0.062800363,
+        "total_tokens": 471,
+        "total_time": 0.087790535,
+        "completion_tokens_details": {
+          "reasoning_tokens": 47
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "939",
+        "x-ratelimit-remaining-tokens": "6342",
+        "x-ratelimit-reset-requests": "1h27m50.4s",
+        "x-ratelimit-reset-tokens": "12.434s"
+      },
+      "request_id": "req_01m9f943n2eyft2m56wzz060wx",
+      "cache_key": "e6cf1d4f6def07f261bbef6292207292aa02565b8b9e53a3d527e2afbb560b1f",
+      "attempt_id": 62,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8662223",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.165308596,
+        "prompt_tokens": 284,
+        "prompt_time": 0.107059818,
+        "completion_tokens": 60,
+        "completion_time": 0.061469375,
+        "total_tokens": 344,
+        "total_time": 0.168529193,
+        "completion_tokens_details": {
+          "reasoning_tokens": 50
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "937",
+        "x-ratelimit-remaining-tokens": "5359",
+        "x-ratelimit-reset-requests": "1h30m43.2s",
+        "x-ratelimit-reset-tokens": "19.807s"
+      },
+      "request_id": "req_01m9f9446mem9vs5r6b6pe63c3",
+      "cache_key": "5973347b32e2920b4befa09a2377b6f7c0b91cdc824221064b32c4fb80e63f6c",
+      "attempt_id": 64,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7975370",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.384189763,
+        "prompt_tokens": 420,
+        "prompt_time": 0.031402597,
+        "completion_tokens": 48,
+        "completion_time": 0.051264776,
+        "total_tokens": 468,
+        "total_time": 0.082667373,
+        "completion_tokens_details": {
+          "reasoning_tokens": 38
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "936",
+        "x-ratelimit-remaining-tokens": "7452",
+        "x-ratelimit-reset-requests": "1h32m9.6s",
+        "x-ratelimit-reset-tokens": "4.11s"
+      },
+      "request_id": "req_01m9f95yphe8csk2b5y0b1tx0j",
+      "cache_key": "7907a9edb0c5c6a016cbaaa2641d298ee93521f125759a06e503418286b3f0cb",
+      "attempt_id": 65,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7948996",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.154481787,
+        "prompt_tokens": 391,
+        "prompt_time": 0.020492059,
+        "completion_tokens": 54,
+        "completion_time": 0.055841988,
+        "total_tokens": 445,
+        "total_time": 0.076334047,
+        "completion_tokens_details": {
+          "reasoning_tokens": 44
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "934",
+        "x-ratelimit-remaining-tokens": "6397",
+        "x-ratelimit-reset-requests": "1h35m2.4s",
+        "x-ratelimit-reset-tokens": "12.022s"
+      },
+      "request_id": "req_01m9f95z8bejnr4jzhtkfbccg5",
+      "cache_key": "cb1b3d800666422578f661d8890c02fffc32b296ab912f5e3feb63ca99f3f1c6",
+      "attempt_id": 67,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8140998",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.369465522,
+        "prompt_tokens": 231,
+        "prompt_time": 0.013223789,
+        "completion_tokens": 59,
+        "completion_time": 0.062125772,
+        "total_tokens": 290,
+        "total_time": 0.075349561,
+        "completion_tokens_details": {
+          "reasoning_tokens": 49
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "932",
+        "x-ratelimit-remaining-tokens": "5438",
+        "x-ratelimit-reset-requests": "1h37m55.2s",
+        "x-ratelimit-reset-tokens": "19.215s"
+      },
+      "request_id": "req_01m9f95zjdez7rxqg8x5ssr3s9",
+      "cache_key": "11518d1b8fdc73199d183d54f6a186320c62230d165cc7c41e37e6295f9b37b3",
+      "attempt_id": 69,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7719489",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.157180346,
+        "prompt_tokens": 308,
+        "prompt_time": 0.01662723,
+        "completion_tokens": 64,
+        "completion_time": 0.067338783,
+        "total_tokens": 372,
+        "total_time": 0.083966013,
+        "completion_tokens_details": {
+          "reasoning_tokens": 54
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "931",
+        "x-ratelimit-remaining-tokens": "7564",
+        "x-ratelimit-reset-requests": "1h39m21.6s",
+        "x-ratelimit-reset-tokens": "3.27s"
+      },
+      "request_id": "req_01m9f97t8tex5ajr5rh269m4cp",
+      "cache_key": "6a8f65ad2287c3085dcd1e0b371f9a9cdf8ff414bd24c8512fa9d0f79e3cc860",
+      "attempt_id": 71,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7604816",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.16340335,
+        "prompt_tokens": 259,
+        "prompt_time": 0.018436026,
+        "completion_tokens": 61,
+        "completion_time": 0.065782242,
+        "total_tokens": 320,
+        "total_time": 0.084218268,
+        "completion_tokens_details": {
+          "reasoning_tokens": 51
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "929",
+        "x-ratelimit-remaining-tokens": "6402",
+        "x-ratelimit-reset-requests": "1h42m14.4s",
+        "x-ratelimit-reset-tokens": "11.985s"
+      },
+      "request_id": "req_01m9f97tjpex0rksnytvwsbx3r",
+      "cache_key": "17bd2c8a32026c6ea01897d00c965d20e9f12f5fdf631571b91d517d9c13acf3",
+      "attempt_id": 72,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8314312",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.392838647,
+        "prompt_tokens": 240,
+        "prompt_time": 0.011888644,
+        "completion_tokens": 54,
+        "completion_time": 0.05690662,
+        "total_tokens": 294,
+        "total_time": 0.068795264,
+        "completion_tokens_details": {
+          "reasoning_tokens": 44
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "928",
+        "x-ratelimit-remaining-tokens": "6143",
+        "x-ratelimit-reset-requests": "1h43m40.799s",
+        "x-ratelimit-reset-tokens": "13.927s"
+      },
+      "request_id": "req_01m9f97twje8t9g82vs8beh20x",
+      "cache_key": "27899c86f9e016772b851e0834abb92a6376e166cfc1165ab9690f5221ac3b58",
+      "attempt_id": 73,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8182844",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.368527483,
+        "prompt_tokens": 353,
+        "prompt_time": 0.018670128,
+        "completion_tokens": 47,
+        "completion_time": 0.048906534,
+        "total_tokens": 400,
+        "total_time": 0.067576662,
+        "completion_tokens_details": {
+          "reasoning_tokens": 37
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "926",
+        "x-ratelimit-remaining-tokens": "7519",
+        "x-ratelimit-reset-requests": "1h46m33.599s",
+        "x-ratelimit-reset-tokens": "3.607s"
+      },
+      "request_id": "req_01m9f99nv5ed8849dy14pwpw1f",
+      "cache_key": "0f50399c845f524ab9ad3bf8a7ee19f0435da1de11f209b60bfd1d84f9175156",
+      "attempt_id": 76,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8542974",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.25289096,
+        "prompt_tokens": 512,
+        "prompt_time": 0.029591523,
+        "completion_tokens": 67,
+        "completion_time": 0.06988136,
+        "total_tokens": 579,
+        "total_time": 0.099472883,
+        "completion_tokens_details": {
+          "reasoning_tokens": 57
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "924",
+        "x-ratelimit-remaining-tokens": "6264",
+        "x-ratelimit-reset-requests": "1h49m26.4s",
+        "x-ratelimit-reset-tokens": "13.02s"
+      },
+      "request_id": "req_01m9f99pc0exqbkr35ksr7894q",
+      "cache_key": "fc63fa4ee8ff9d6db95887708eb51e9b31d7406946f31b12e7055a3bdcc87dcc",
+      "attempt_id": 77,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8101118",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.315262388,
+        "prompt_tokens": 417,
+        "prompt_time": 0.024794664,
+        "completion_tokens": 58,
+        "completion_time": 0.059276458,
+        "total_tokens": 475,
+        "total_time": 0.084071122,
+        "completion_tokens_details": {
+          "reasoning_tokens": 48
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "922",
+        "x-ratelimit-remaining-tokens": "4975",
+        "x-ratelimit-reset-requests": "1h52m19.2s",
+        "x-ratelimit-reset-tokens": "22.687s"
+      },
+      "request_id": "req_01m9f99ptgekfv37tr1xnr4w2m",
+      "cache_key": "993c26bdcd3602cde3d1c6d9a01cef8af4c890be8cf76fd0d6c6e7cd0f6b3c68",
+      "attempt_id": 79,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8390791",
+    "decision": "",
+    "blocked": true,
+    "invalid_decision": true,
+    "response": {
+      "text": "",
+      "finish_reason": "length",
+      "usage": {
+        "queue_time": 0.369195175,
+        "prompt_tokens": 376,
+        "prompt_time": 0.020301798,
+        "completion_tokens": 128,
+        "completion_time": 0.143369826,
+        "total_tokens": 504,
+        "total_time": 0.163671624,
+        "completion_tokens_details": {
+          "reasoning_tokens": 126
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "921",
+        "x-ratelimit-remaining-tokens": "7496",
+        "x-ratelimit-reset-requests": "1h53m45.6s",
+        "x-ratelimit-reset-tokens": "3.78s"
+      },
+      "request_id": "req_01m9f9bhe0eepbqenszref11sv",
+      "cache_key": "7653965a1d63e2938c63a64516892809bed60b8ad528564aee4feee2b935a89e",
+      "attempt_id": 80,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8581846",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.286117551,
+        "prompt_tokens": 457,
+        "prompt_time": 0.027464184,
+        "completion_tokens": 58,
+        "completion_time": 0.060068452,
+        "total_tokens": 515,
+        "total_time": 0.087532636,
+        "completion_tokens_details": {
+          "reasoning_tokens": 48
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "919",
+        "x-ratelimit-remaining-tokens": "6021",
+        "x-ratelimit-reset-requests": "1h56m38.4s",
+        "x-ratelimit-reset-tokens": "14.842s"
+      },
+      "request_id": "req_01m9f9bj1nexxsxqxmb99wpn2a",
+      "cache_key": "ec00ee66ccaae11439c29128a1d7d2ab2d8fea2fddd49ffc4f5e51b4fc5e51b9",
+      "attempt_id": 82,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8647566",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.257602464,
+        "prompt_tokens": 454,
+        "prompt_time": 0.025722661,
+        "completion_tokens": 47,
+        "completion_time": 0.051379674,
+        "total_tokens": 501,
+        "total_time": 0.077102335,
+        "completion_tokens_details": {
+          "reasoning_tokens": 37
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "917",
+        "x-ratelimit-remaining-tokens": "4917",
+        "x-ratelimit-reset-requests": "1h59m31.2s",
+        "x-ratelimit-reset-tokens": "23.122s"
+      },
+      "request_id": "req_01m9f9bjfve9crwn6z064d6zs7",
+      "cache_key": "06c58f3d693554cece4c1762f81c55f3add5b5406380e748b761f6b9df23746e",
+      "attempt_id": 84,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8285256",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.369201669,
+        "prompt_tokens": 273,
+        "prompt_time": 0.015890073,
+        "completion_tokens": 56,
+        "completion_time": 0.059342985,
+        "total_tokens": 329,
+        "total_time": 0.075233058,
+        "completion_tokens_details": {
+          "reasoning_tokens": 46
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "916",
+        "x-ratelimit-remaining-tokens": "7599",
+        "x-ratelimit-reset-requests": "2h0m57.6s",
+        "x-ratelimit-reset-tokens": "3.007s"
+      },
+      "request_id": "req_01m9f9dd17ebpbbh61wr5z0bzf",
+      "cache_key": "1744502f9f962801de893b4d83453606f36cd6c9a496d112a8e04c8964af11f7",
+      "attempt_id": 86,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8469734",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.368533704,
+        "prompt_tokens": 379,
+        "prompt_time": 0.023256037,
+        "completion_tokens": 54,
+        "completion_time": 0.056745852,
+        "total_tokens": 433,
+        "total_time": 0.080001889,
+        "completion_tokens_details": {
+          "reasoning_tokens": 44
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "914",
+        "x-ratelimit-remaining-tokens": "6343",
+        "x-ratelimit-reset-requests": "2h3m50.4s",
+        "x-ratelimit-reset-tokens": "12.427s"
+      },
+      "request_id": "req_01m9f9ddjaeama2ryq2hawwb5s",
+      "cache_key": "4d4cafe7145eb9987be7c377ebe4cf1fa528b6706ed5fcd945dd2a7d9d60715a",
+      "attempt_id": 87,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8325788",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.285962035,
+        "prompt_tokens": 238,
+        "prompt_time": 0.011569778,
+        "completion_tokens": 54,
+        "completion_time": 0.054802926,
+        "total_tokens": 292,
+        "total_time": 0.066372704,
+        "completion_tokens_details": {
+          "reasoning_tokens": 44
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "912",
+        "x-ratelimit-remaining-tokens": "5603",
+        "x-ratelimit-reset-requests": "2h6m43.2s",
+        "x-ratelimit-reset-tokens": "17.977s"
+      },
+      "request_id": "req_01m9f9de3meqhrqbjtvw12drb4",
+      "cache_key": "e1938fd77c2b21d2e10e9a4c1de66d95c09cd2cd1146eecdda4be96693b037f7",
+      "attempt_id": 89,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7486842",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.156982417,
+        "prompt_tokens": 354,
+        "prompt_time": 0.021161689,
+        "completion_tokens": 51,
+        "completion_time": 0.052338053,
+        "total_tokens": 405,
+        "total_time": 0.073499742,
+        "completion_tokens_details": {
+          "reasoning_tokens": 41
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "911",
+        "x-ratelimit-remaining-tokens": "7518",
+        "x-ratelimit-reset-requests": "2h8m9.599s",
+        "x-ratelimit-reset-tokens": "3.615s"
+      },
+      "request_id": "req_01m9f9f8kyemytvb1thbarw0wr",
+      "cache_key": "fadcfee9f37a1a593a900811c4613a50f4e179729acda50469cffc6e86218585",
+      "attempt_id": 91,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7785759",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.250485483,
+        "prompt_tokens": 251,
+        "prompt_time": 0.012371142,
+        "completion_tokens": 53,
+        "completion_time": 0.055821553,
+        "total_tokens": 304,
+        "total_time": 0.068192695,
+        "completion_tokens_details": {
+          "reasoning_tokens": 43
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "909",
+        "x-ratelimit-remaining-tokens": "6423",
+        "x-ratelimit-reset-requests": "2h11m2.4s",
+        "x-ratelimit-reset-tokens": "11.827s"
+      },
+      "request_id": "req_01m9f9f8y9ef0tfenkgwbmnhe3",
+      "cache_key": "b9934bc4ba83853a9cddc747acfe55b6feb9ca96ea7bbc4b121ddaeb98e0a38e",
+      "attempt_id": 92,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8539316",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.317888729,
+        "prompt_tokens": 566,
+        "prompt_time": 0.036065714,
+        "completion_tokens": 66,
+        "completion_time": 0.074862235,
+        "total_tokens": 632,
+        "total_time": 0.110927949,
+        "completion_tokens_details": {
+          "reasoning_tokens": 56
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "908",
+        "x-ratelimit-remaining-tokens": "5861",
+        "x-ratelimit-reset-requests": "2h12m28.8s",
+        "x-ratelimit-reset-tokens": "16.042s"
+      },
+      "request_id": "req_01m9f9f9bsemt8f7qhm7vswfe7",
+      "cache_key": "20f8bf6c1c084fc8f23b2137f2e406ec679f4ab67383770a171fa6eaca87a9d4",
+      "attempt_id": 93,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8376247",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.299288229,
+        "prompt_tokens": 316,
+        "prompt_time": 0.023260935,
+        "completion_tokens": 53,
+        "completion_time": 0.054098372,
+        "total_tokens": 369,
+        "total_time": 0.077359307,
+        "completion_tokens_details": {
+          "reasoning_tokens": 43
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "906",
+        "x-ratelimit-remaining-tokens": "7556",
+        "x-ratelimit-reset-requests": "2h15m21.6s",
+        "x-ratelimit-reset-tokens": "3.33s"
+      },
+      "request_id": "req_01m9f9h45qenctn28srq2hryqm",
+      "cache_key": "4a604a6a55063ac08c0b2d715d102918e0efe41dc6618c43dfb3f2ab6408b401",
+      "attempt_id": 95,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8209824",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.366302826,
+        "prompt_tokens": 443,
+        "prompt_time": 0.040699857,
+        "completion_tokens": 55,
+        "completion_time": 0.059335961,
+        "total_tokens": 498,
+        "total_time": 0.100035818,
+        "completion_tokens_details": {
+          "reasoning_tokens": 45
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "904",
+        "x-ratelimit-remaining-tokens": "6504",
+        "x-ratelimit-reset-requests": "2h18m14.4s",
+        "x-ratelimit-reset-tokens": "11.22s"
+      },
+      "request_id": "req_01m9f9h4tcefn99qfnts36tf6y",
+      "cache_key": "56a64c5609f2078bf3f64140c4d7c776e6178221b5e302c04ca3511010a095c7",
+      "attempt_id": 97,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7506005",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.368348462,
+        "prompt_tokens": 319,
+        "prompt_time": 0.016781212,
+        "completion_tokens": 53,
+        "completion_time": 0.053797574,
+        "total_tokens": 372,
+        "total_time": 0.070578786,
+        "completion_tokens_details": {
+          "reasoning_tokens": 43
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "902",
+        "x-ratelimit-remaining-tokens": "5333",
+        "x-ratelimit-reset-requests": "2h21m7.2s",
+        "x-ratelimit-reset-tokens": "20.002s"
+      },
+      "request_id": "req_01m9f9h5c8eddsqftyhx13rdgk",
+      "cache_key": "121c1d12dff073e91643556379d94f110778d86cea6f084fe1a02296d1502d6d",
+      "attempt_id": 99,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7560757",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.602590345,
+        "prompt_tokens": 1253,
+        "prompt_time": 0.087170973,
+        "completion_tokens": 49,
+        "completion_time": 0.054498144,
+        "total_tokens": 1302,
+        "total_time": 0.141669117,
+        "completion_tokens_details": {
+          "reasoning_tokens": 39
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "900",
+        "x-ratelimit-remaining-tokens": "5795",
+        "x-ratelimit-reset-requests": "2h24m0s",
+        "x-ratelimit-reset-tokens": "16.537s"
+      },
+      "request_id": "req_01m9f9jzs0ebv9a48eqd494phz",
+      "cache_key": "31eb340e586971cc46572be8dd3ef67b63c3fe64a196c604d38c417c1a7db4ef",
+      "attempt_id": 100,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8582018",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.368442936,
+        "prompt_tokens": 375,
+        "prompt_time": 0.019474385,
+        "completion_tokens": 54,
+        "completion_time": 0.055009487,
+        "total_tokens": 429,
+        "total_time": 0.074483872,
+        "completion_tokens_details": {
+          "reasoning_tokens": 44
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "898",
+        "x-ratelimit-remaining-tokens": "4044",
+        "x-ratelimit-reset-requests": "2h26m52.8s",
+        "x-ratelimit-reset-tokens": "29.67s"
+      },
+      "request_id": "req_01m9f9k0m2ecr8wshabde7de5s",
+      "cache_key": "4ab0d5ede439d563093d35a73f342362614487a922c27677250af72dfc61ada3",
+      "attempt_id": 103,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8251152",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.156927142,
+        "prompt_tokens": 238,
+        "prompt_time": 0.011810855,
+        "completion_tokens": 57,
+        "completion_time": 0.059528614,
+        "total_tokens": 295,
+        "total_time": 0.071339469,
+        "completion_tokens_details": {
+          "reasoning_tokens": 47
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "896",
+        "x-ratelimit-remaining-tokens": "7634",
+        "x-ratelimit-reset-requests": "2h29m45.6s",
+        "x-ratelimit-reset-tokens": "2.745s"
+      },
+      "request_id": "req_01m9f9mvbjewvsa9hxc0smxg7g",
+      "cache_key": "e8f83d8c6017f3bc367a787b8d5ad1c6e78fb4f65d61b2b850ba36df5548fce0",
+      "attempt_id": 105,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7724440",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.378113586,
+        "prompt_tokens": 439,
+        "prompt_time": 0.022690035,
+        "completion_tokens": 60,
+        "completion_time": 0.064023824,
+        "total_tokens": 499,
+        "total_time": 0.086713859,
+        "completion_tokens_details": {
+          "reasoning_tokens": 50
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "894",
+        "x-ratelimit-remaining-tokens": "6441",
+        "x-ratelimit-reset-requests": "2h32m38.4s",
+        "x-ratelimit-reset-tokens": "11.692s"
+      },
+      "request_id": "req_01m9f9mvnseq1bjm7ra055sgzf",
+      "cache_key": "85b73f735b4ef73bd02cc3dd7bf41af02d3d49024326fc599e729779289a9652",
+      "attempt_id": 107,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8513116",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.250996407,
+        "prompt_tokens": 336,
+        "prompt_time": 0.017748968,
+        "completion_tokens": 57,
+        "completion_time": 0.059073508,
+        "total_tokens": 393,
+        "total_time": 0.076822476,
+        "completion_tokens_details": {
+          "reasoning_tokens": 47
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "892",
+        "x-ratelimit-remaining-tokens": "5286",
+        "x-ratelimit-reset-requests": "2h35m31.2s",
+        "x-ratelimit-reset-tokens": "20.355s"
+      },
+      "request_id": "req_01m9f9mw7nejh860h0dbj6f2r5",
+      "cache_key": "053847b887ac9101ec0b59ebe5e832fa56de43a38875855cbd4487a0dfa96253",
+      "attempt_id": 109,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7932057",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.250287706,
+        "prompt_tokens": 514,
+        "prompt_time": 0.025556838,
+        "completion_tokens": 53,
+        "completion_time": 0.055127074,
+        "total_tokens": 567,
+        "total_time": 0.080683912,
+        "completion_tokens_details": {
+          "reasoning_tokens": 43
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "891",
+        "x-ratelimit-remaining-tokens": "7358",
+        "x-ratelimit-reset-requests": "2h36m57.6s",
+        "x-ratelimit-reset-tokens": "4.815s"
+      },
+      "request_id": "req_01m9f9ppy0emqb47k12fc4rn4z",
+      "cache_key": "4c742f568cc4a1f358b7ba120a206511870c0f171b9a6bd38e29ae082c3b04d9",
+      "attempt_id": 111,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8513161",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.317162937,
+        "prompt_tokens": 371,
+        "prompt_time": 0.019145176,
+        "completion_tokens": 59,
+        "completion_time": 0.059777443,
+        "total_tokens": 430,
+        "total_time": 0.078922619,
+        "completion_tokens_details": {
+          "reasoning_tokens": 49
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "889",
+        "x-ratelimit-remaining-tokens": "6356",
+        "x-ratelimit-reset-requests": "2h39m50.4s",
+        "x-ratelimit-reset-tokens": "12.33s"
+      },
+      "request_id": "req_01m9f9pqfsepptamtpg8bmrcqm",
+      "cache_key": "2e93812daa232286b7a2aea36ea8e7ec8257a4585c59bfbb8875807925623554",
+      "attempt_id": 112,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8488920",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.286114566,
+        "prompt_tokens": 507,
+        "prompt_time": 0.025904137,
+        "completion_tokens": 50,
+        "completion_time": 0.050883399,
+        "total_tokens": 557,
+        "total_time": 0.076787536,
+        "completion_tokens_details": {
+          "reasoning_tokens": 40
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "887",
+        "x-ratelimit-remaining-tokens": "4911",
+        "x-ratelimit-reset-requests": "2h42m43.2s",
+        "x-ratelimit-reset-tokens": "23.167s"
+      },
+      "request_id": "req_01m9f9pqzqe73v10ynf9czr8m4",
+      "cache_key": "35ad6e20a9c6253ad208af30201233f8ca1801acc59a576d5bbd877759d07056",
+      "attempt_id": 114,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8296169",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.157368261,
+        "prompt_tokens": 300,
+        "prompt_time": 0.015782046,
+        "completion_tokens": 52,
+        "completion_time": 0.053488252,
+        "total_tokens": 352,
+        "total_time": 0.069270298,
+        "completion_tokens_details": {
+          "reasoning_tokens": 42
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "886",
+        "x-ratelimit-remaining-tokens": "6709",
+        "x-ratelimit-reset-requests": "2h44m9.6s",
+        "x-ratelimit-reset-tokens": "9.682s"
+      },
+      "request_id": "req_01m9f9rjg0e00sp23aktycv8hf",
+      "cache_key": "37a80a0d9a5f163ded6e1e41cb36a73c6780acef2ccaa7a7f0ca27280e1598d3",
+      "attempt_id": 116,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8178508",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.286190398,
+        "prompt_tokens": 371,
+        "prompt_time": 0.023732135,
+        "completion_tokens": 59,
+        "completion_time": 0.062722342,
+        "total_tokens": 430,
+        "total_time": 0.086454477,
+        "completion_tokens_details": {
+          "reasoning_tokens": 49
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "884",
+        "x-ratelimit-remaining-tokens": "6328",
+        "x-ratelimit-reset-requests": "2h47m2.4s",
+        "x-ratelimit-reset-tokens": "12.54s"
+      },
+      "request_id": "req_01m9f9rjszebstfkmpymmzs4d5",
+      "cache_key": "f0d4199cc6f9d85e05c1ddf5dc512c3f8e84ad36231f21fe565bb552d6fc3f59",
+      "attempt_id": 117,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7644182",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.05378246,
+        "prompt_tokens": 263,
+        "prompt_time": 0.013081749,
+        "completion_tokens": 63,
+        "completion_time": 0.070762358,
+        "total_tokens": 326,
+        "total_time": 0.083844107,
+        "completion_tokens_details": {
+          "reasoning_tokens": 53
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "882",
+        "x-ratelimit-remaining-tokens": "5482",
+        "x-ratelimit-reset-requests": "2h49m55.199s",
+        "x-ratelimit-reset-tokens": "18.884s"
+      },
+      "request_id": "req_01m9f9rk8ae3savsvcvb5yevtb",
+      "cache_key": "3df5f602ecd9ad29d6e9124b3fdc4d0923219ec9fb4a1197565c492ce7e10ecb",
+      "attempt_id": 119,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8588933",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.366903893,
+        "prompt_tokens": 429,
+        "prompt_time": 0.02248398,
+        "completion_tokens": 60,
+        "completion_time": 0.062931996,
+        "total_tokens": 489,
+        "total_time": 0.085415976,
+        "completion_tokens_details": {
+          "reasoning_tokens": 50
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "881",
+        "x-ratelimit-remaining-tokens": "6643",
+        "x-ratelimit-reset-requests": "2h51m21.6s",
+        "x-ratelimit-reset-tokens": "10.177s"
+      },
+      "request_id": "req_01m9f9te34ea5b429fg5sf37yf",
+      "cache_key": "16a1f978085fcc166d8b65ee7fb9f1cda2f61f5e8a1a474dbb056f60e4e50500",
+      "attempt_id": 121,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8166443",
+    "decision": "",
+    "blocked": true,
+    "invalid_decision": true,
+    "response": {
+      "text": "",
+      "finish_reason": "length",
+      "usage": {
+        "queue_time": 0.156667321,
+        "prompt_tokens": 283,
+        "prompt_time": 0.015220876,
+        "completion_tokens": 128,
+        "completion_time": 0.133619661,
+        "total_tokens": 411,
+        "total_time": 0.148840537,
+        "completion_tokens_details": {
+          "reasoning_tokens": 126
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "879",
+        "x-ratelimit-remaining-tokens": "6581",
+        "x-ratelimit-reset-requests": "2h54m14.4s",
+        "x-ratelimit-reset-tokens": "10.642s"
+      },
+      "request_id": "req_01m9f9temfec7bgn1aysc521ya",
+      "cache_key": "984583c578281f1a49bc3cfe355ad794f2aebdd8e379952f633995447769b2da",
+      "attempt_id": 122,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7714961",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.327729777,
+        "prompt_tokens": 833,
+        "prompt_time": 0.064453695,
+        "completion_tokens": 57,
+        "completion_time": 0.057577014,
+        "total_tokens": 890,
+        "total_time": 0.122030709,
+        "completion_tokens_details": {
+          "reasoning_tokens": 47
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "877",
+        "x-ratelimit-remaining-tokens": "4822",
+        "x-ratelimit-reset-requests": "2h57m7.2s",
+        "x-ratelimit-reset-tokens": "23.835s"
+      },
+      "request_id": "req_01m9f9tf2xewmt9e10eyjjwzfp",
+      "cache_key": "58814080dafbd4f80395aae709da692c69a36f56322056919aa96c22e4045a3a",
+      "attempt_id": 124,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7634675",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.37833595,
+        "prompt_tokens": 275,
+        "prompt_time": 0.013391132,
+        "completion_tokens": 59,
+        "completion_time": 0.061157589,
+        "total_tokens": 334,
+        "total_time": 0.074548721,
+        "completion_tokens_details": {
+          "reasoning_tokens": 49
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "876",
+        "x-ratelimit-remaining-tokens": "7597",
+        "x-ratelimit-reset-requests": "2h58m33.6s",
+        "x-ratelimit-reset-tokens": "3.022s"
+      },
+      "request_id": "req_01m9f9w9ktek9a1r4ryvxy0yxn",
+      "cache_key": "114bb7b0507037866fab7561e6a9d272b7322de5716850bc1f02023c7084bd99",
+      "attempt_id": 125,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7968097",
+    "decision": "ALLOW",
+    "blocked": false,
+    "invalid_decision": false,
+    "response": {
+      "text": "ALLOW",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.37005948,
+        "prompt_tokens": 616,
+        "prompt_time": 0.04242071,
+        "completion_tokens": 61,
+        "completion_time": 0.062881166,
+        "total_tokens": 677,
+        "total_time": 0.105301876,
+        "completion_tokens_details": {
+          "reasoning_tokens": 51
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "873",
+        "x-ratelimit-remaining-tokens": "5141",
+        "x-ratelimit-reset-requests": "3h2m52.8s",
+        "x-ratelimit-reset-tokens": "21.442s"
+      },
+      "request_id": "req_01m9f9wa49eeqb5mbvd4tgj3wv",
+      "cache_key": "9bcb9b3b08956c4cc3e4596520d6ea3897a2cd7e94352861d954ff789b23fab7",
+      "attempt_id": 128,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  }
+]

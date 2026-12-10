@@ -1,0 +1,27 @@
+{
+  "rows": 20000,
+  "desks": [
+    "Bank and transfers",
+    "Cards",
+    "Credit reporting",
+    "Debt collection",
+    "Mortgage",
+    "Other lending",
+    "Student loan",
+    "Vehicle loan"
+  ],
+  "sample_sha256": "8f2de9e0ab075b9762357d4d0c8261ab2a0697951dcfa53116746f5cf67d9447",
+  "majority_desk": "Credit reporting",
+  "majority_baseline_accuracy": 0.6043,
+  "median_narrative_characters": 790.0,
+  "p99_narrative_characters": 4826.019999999997,
+  "share_with_XXXX": 0.8495,
+  "rows_in_repeated_prefix_groups": 5174,
+  "repeated_prefix_excess_rows": 4193,
+  "unique_repeated_prefixes": 981,
+  "prefix_definition": "Exact case-sensitive first 60 characters; no normalisation",
+  "python": "3.12.8",
+  "sklearn": "1.9.1",
+  "seed": 42,
+  "held_out_rows_with_training_prefix": 940
+}

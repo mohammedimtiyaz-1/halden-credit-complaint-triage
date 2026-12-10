@@ -1,0 +1,26 @@
+{
+  "evaluation": "frozen personal balanced eval40",
+  "llm_run_id": "71f69ce48bc04b83890f4d6a3df75379",
+  "rows": [
+    {
+      "router": "LLM",
+      "accuracy": 0.725,
+      "macro_f1": 0.7533119658119658,
+      "misroutes_per_1000": 275.0,
+      "invalid_outputs": 5
+    },
+    {
+      "router": "baseline",
+      "accuracy": 0.675,
+      "macro_f1": 0.6151879370629371,
+      "misroutes_per_1000": 324.99999999999994
+    },
+    {
+      "router": "selected",
+      "accuracy": 0.725,
+      "macro_f1": 0.706024531024531,
+      "misroutes_per_1000": 275.0
+    }
+  ],
+  "call_attempts_to_date": 49
+}

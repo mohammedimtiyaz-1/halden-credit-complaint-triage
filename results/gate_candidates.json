@@ -1,0 +1,68 @@
+[
+  {
+    "complaint_id": "8220909",
+    "actual": "Other lending",
+    "prediction": "Vehicle loan",
+    "response": "Vehicle loan"
+  },
+  {
+    "complaint_id": "7975370",
+    "actual": "Debt collection",
+    "prediction": "Credit reporting",
+    "response": "Credit reporting"
+  },
+  {
+    "complaint_id": "8314312",
+    "actual": "Bank and transfers",
+    "prediction": "INVALID",
+    "response": ""
+  },
+  {
+    "complaint_id": "8542974",
+    "actual": "Credit reporting",
+    "prediction": "INVALID",
+    "response": ""
+  },
+  {
+    "complaint_id": "8469734",
+    "actual": "Other lending",
+    "prediction": "Credit reporting",
+    "response": "Credit reporting"
+  },
+  {
+    "complaint_id": "7785759",
+    "actual": "Vehicle loan",
+    "prediction": "INVALID",
+    "response": ""
+  },
+  {
+    "complaint_id": "8376247",
+    "actual": "Vehicle loan",
+    "prediction": "Credit reporting",
+    "response": "Credit reporting"
+  },
+  {
+    "complaint_id": "7724440",
+    "actual": "Cards",
+    "prediction": "Credit reporting",
+    "response": "Credit reporting"
+  },
+  {
+    "complaint_id": "8488920",
+    "actual": "Other lending",
+    "prediction": "INVALID",
+    "response": ""
+  },
+  {
+    "complaint_id": "7644182",
+    "actual": "Vehicle loan",
+    "prediction": "INVALID",
+    "response": ""
+  },
+  {
+    "complaint_id": "7634675",
+    "actual": "Other lending",
+    "prediction": "Debt collection",
+    "response": "Debt collection"
+  }
+]

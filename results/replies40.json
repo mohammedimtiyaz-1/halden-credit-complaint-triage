@@ -1,0 +1,1482 @@
+[
+  {
+    "complaint_id": "8220909",
+    "routed_desk": "Vehicle loan",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Vehicle loan\",\"reply\":\"Thank you for reaching out. We have received your complaint and it has been forwarded to the Vehicle Loan desk for further review. Our team will examine the details and will contact you with next steps. If you have any additional information or documentation that may assist the review, please feel free to share it. We appreciate your patience as we work on this matter.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.286587582,
+        "prompt_tokens": 362,
+        "prompt_time": 0.023617763,
+        "completion_tokens": 375,
+        "completion_time": 0.404168768,
+        "total_tokens": 737,
+        "total_time": 0.427786531,
+        "completion_tokens_details": {
+          "reasoning_tokens": 281
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "950",
+        "x-ratelimit-remaining-tokens": "6824",
+        "x-ratelimit-reset-requests": "1h12m0s",
+        "x-ratelimit-reset-tokens": "8.82s"
+      },
+      "request_id": "req_01m9f90byeecqbfw98raj83424",
+      "cache_key": "934c3e0c076906160b7eb3daae27548da72af725e68a2dafde9b80635d2c1d63",
+      "attempt_id": 51,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7979471",
+    "routed_desk": "Bank and transfers",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Bank and transfers\",\"reply\":\"Thank you for reaching out. We have received your complaint and it has been forwarded to the appropriate team for review. A member of our team will contact you shortly to discuss the next steps. If you have any additional information or documentation that may assist in the review, please let us know. We appreciate your patience during this process.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.156280065,
+        "prompt_tokens": 431,
+        "prompt_time": 0.027893381,
+        "completion_tokens": 337,
+        "completion_time": 0.352906997,
+        "total_tokens": 768,
+        "total_time": 0.380800378,
+        "completion_tokens_details": {
+          "reasoning_tokens": 247
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "947",
+        "x-ratelimit-remaining-tokens": "5137",
+        "x-ratelimit-reset-requests": "1h16m19.2s",
+        "x-ratelimit-reset-tokens": "21.472s"
+      },
+      "request_id": "req_01m9f90cqaefbtten7rxnyq0ky",
+      "cache_key": "d3457c8c58f5c1824613c8d4da760fd138d878cfcda0ba44713ffa53a31fe8d6",
+      "attempt_id": 54,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8662223",
+    "routed_desk": "Bank and transfers",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Bank and transfers\",\"reply\":\"Thank you for reaching out. We have received your complaint and it has been forwarded to the Halden Credit desk for further review. A member of our team will contact you shortly to discuss the next steps. If you have any additional information or documentation that may assist the review, please provide it. We appreciate your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.39235974,
+        "prompt_tokens": 301,
+        "prompt_time": 0.018447591,
+        "completion_tokens": 366,
+        "completion_time": 0.396846657,
+        "total_tokens": 667,
+        "total_time": 0.415294248,
+        "completion_tokens_details": {
+          "reasoning_tokens": 278
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "944",
+        "x-ratelimit-remaining-tokens": "5697",
+        "x-ratelimit-reset-requests": "1h20m38.4s",
+        "x-ratelimit-reset-tokens": "17.272s"
+      },
+      "request_id": "req_01m9f927h4eykt77a9crdd7vvy",
+      "cache_key": "6c85699cbf467709c7fd211d0281aa963bba869f3e22d57c726b0ff3fd222302",
+      "attempt_id": 55,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7975370",
+    "routed_desk": "Credit reporting",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Credit reporting\",\"reply\":\"Thank you for reaching out. We have received your complaint and have forwarded it to the Halden Credit desk for further review. Our team will examine the details and determine the appropriate next steps. We appreciate your patience as we work through this matter.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.382908747,
+        "prompt_tokens": 436,
+        "prompt_time": 0.025903024,
+        "completion_tokens": 183,
+        "completion_time": 0.190801937,
+        "total_tokens": 619,
+        "total_time": 0.216704961,
+        "completion_tokens_details": {
+          "reasoning_tokens": 111
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "942",
+        "x-ratelimit-remaining-tokens": "5058",
+        "x-ratelimit-reset-requests": "1h23m31.2s",
+        "x-ratelimit-reset-tokens": "22.065s"
+      },
+      "request_id": "req_01m9f928csexdam8sprj1d8z7k",
+      "cache_key": "e037d176f378ea0ccf31098a5aa2ad244a55ac30431b0e85e222fc8f05ef9fdd",
+      "attempt_id": 59,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7948996",
+    "routed_desk": "Mortgage",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Mortgage\",\"reply\":\"Thank you for reaching out. We have received your message regarding the foreclosure proceedings and have forwarded it to the Halden Credit desk for further review. A member of that team will contact you to discuss the next steps. We appreciate your patience as we work through this matter.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.374334033,
+        "prompt_tokens": 406,
+        "prompt_time": 0.02216697,
+        "completion_tokens": 330,
+        "completion_time": 0.340601412,
+        "total_tokens": 736,
+        "total_time": 0.362768382,
+        "completion_tokens_details": {
+          "reasoning_tokens": 254
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "941",
+        "x-ratelimit-remaining-tokens": "7219",
+        "x-ratelimit-reset-requests": "1h24m57.599s",
+        "x-ratelimit-reset-tokens": "5.857s"
+      },
+      "request_id": "req_01m9f9432hed1befq6brncb97f",
+      "cache_key": "873ba413d9593fb8268a85035356ae8e3a8262e719a3cc399710f0b3be04ed18",
+      "attempt_id": 60,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8140998",
+    "routed_desk": "Credit reporting",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Credit reporting\",\"reply\":\"Thank you for reaching out. We have received your complaint about the unauthorized credit inquiries and will review the details with our Credit Reporting team. We will keep you informed of the next steps in the investigation process. If you have any additional information or documentation that may assist us, please let us know.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.250684409,
+        "prompt_tokens": 247,
+        "prompt_time": 0.012081306,
+        "completion_tokens": 261,
+        "completion_time": 0.276182527,
+        "total_tokens": 508,
+        "total_time": 0.288263833,
+        "completion_tokens_details": {
+          "reasoning_tokens": 179
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "938",
+        "x-ratelimit-remaining-tokens": "5658",
+        "x-ratelimit-reset-requests": "1h29m16.8s",
+        "x-ratelimit-reset-tokens": "17.565s"
+      },
+      "request_id": "req_01m9f943whez38mcw7p659rvpj",
+      "cache_key": "8dcd75ab61b80356c4e011e8512161461d92d76a75754e77944e14d50cb3206b",
+      "attempt_id": 63,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7719489",
+    "routed_desk": "Credit reporting",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Credit reporting\",\"reply\":\"Thank you for reaching out. We have received your complaint regarding the items on your credit report. Our Credit Reporting desk will review the details and follow up with you shortly. We appreciate your patience as we investigate this matter. If you have any additional information, please let us know.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.317423765,
+        "prompt_tokens": 324,
+        "prompt_time": 0.017443907,
+        "completion_tokens": 295,
+        "completion_time": 0.316960982,
+        "total_tokens": 619,
+        "total_time": 0.334404889,
+        "completion_tokens_details": {
+          "reasoning_tokens": 216
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "936",
+        "x-ratelimit-remaining-tokens": "7310",
+        "x-ratelimit-reset-requests": "1h32m9.6s",
+        "x-ratelimit-reset-tokens": "5.175s"
+      },
+      "request_id": "req_01m9f95yphe3n84krqc8fq4aam",
+      "cache_key": "5c4a84610fc6cb5c9a946e9afae7d1e3fb2094fce8386292c715653090a169be",
+      "attempt_id": 66,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7604816",
+    "routed_desk": "Vehicle loan",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Vehicle loan\",\"reply\":\"Thank you for contacting us. We have received your complaint regarding the vehicle loan and the situation with your vehicle. Our team will review the details and will contact you with the next steps. If you have any additional information or documentation, please provide it at your earliest convenience. We appreciate your patience during this process.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.154891564,
+        "prompt_tokens": 275,
+        "prompt_time": 0.015815372,
+        "completion_tokens": 424,
+        "completion_time": 0.461065047,
+        "total_tokens": 699,
+        "total_time": 0.476880419,
+        "completion_tokens_details": {
+          "reasoning_tokens": 339
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "933",
+        "x-ratelimit-remaining-tokens": "5704",
+        "x-ratelimit-reset-requests": "1h36m28.8s",
+        "x-ratelimit-reset-tokens": "17.22s"
+      },
+      "request_id": "req_01m9f95zdweqpr1creas1skm61",
+      "cache_key": "ee884caf4ae7c1d260fc3adef6f31b2ae5b5ca8f296a969174069766e9ce2f75",
+      "attempt_id": 68,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8314312",
+    "routed_desk": "Bank and transfers",
+    "route_source": "selected_classical_fallback",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Bank and transfers\",\"reply\":\"Thank you for reaching out. We have received your message and have forwarded it to the Halden Credit desk for further review. Our team will look into the details and get back to you as soon as possible. If you have any additional information or documents that may help, please feel free to share them. We appreciate your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.382278963,
+        "prompt_tokens": 257,
+        "prompt_time": 0.014691088,
+        "completion_tokens": 368,
+        "completion_time": 0.381282931,
+        "total_tokens": 625,
+        "total_time": 0.395974019,
+        "completion_tokens_details": {
+          "reasoning_tokens": 278
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "870",
+        "x-ratelimit-remaining-tokens": "7280",
+        "x-ratelimit-reset-requests": "3h7m12s",
+        "x-ratelimit-reset-tokens": "5.399s"
+      },
+      "request_id": "req_01m9f9yepjeqasv489pmjp1586",
+      "cache_key": "1b1b7c3af475b522ae0c6e1976916a73f66f4edaee0cc6d4b05eb2e0dcf22c54",
+      "attempt_id": 131,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8182844",
+    "routed_desk": "Mortgage",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Mortgage\",\"reply\":\"Thank you for reaching out. We have received your complaint and it has been forwarded to the Halden Credit desk for further review. A member of our team will be in touch with you shortly to discuss the next steps. If you have any additional information you would like to share, please let us know. We appreciate your patience as we work to address your concerns.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.378823305,
+        "prompt_tokens": 368,
+        "prompt_time": 0.019222706,
+        "completion_tokens": 421,
+        "completion_time": 0.461631169,
+        "total_tokens": 789,
+        "total_time": 0.480853875,
+        "completion_tokens_details": {
+          "reasoning_tokens": 326
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "931",
+        "x-ratelimit-remaining-tokens": "7120",
+        "x-ratelimit-reset-requests": "1h39m21.6s",
+        "x-ratelimit-reset-tokens": "6.6s"
+      },
+      "request_id": "req_01m9f97t8tex5vrxsb8h264qk2",
+      "cache_key": "b0eb8b46308ebdb7da35a3cbb57c6c32b3d50119473ddc82edda0fcdf4d3df34",
+      "attempt_id": 70,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8542974",
+    "routed_desk": "Vehicle loan",
+    "route_source": "selected_classical_fallback",
+    "requires_human_review": true,
+    "valid": false,
+    "response": {
+      "text": "{\"desk\":\"Vehicle loan\",\"reply\":\"Thank you for contacting us. We have received your complaint and it has been forwarded to the Halden Credit desk for further review. A member of our team will be in touch with you shortly to discuss the next steps. If you have any additional information or documentation you would like to provide, please let us know. We appreciate your patience",
+      "finish_reason": "length",
+      "usage": {
+        "queue_time": 0.286344171,
+        "prompt_tokens": 528,
+        "prompt_time": 0.027117512,
+        "completion_tokens": 512,
+        "completion_time": 0.523218881,
+        "total_tokens": 1040,
+        "total_time": 0.550336393,
+        "completion_tokens_details": {
+          "reasoning_tokens": 429
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "869",
+        "x-ratelimit-remaining-tokens": "6556",
+        "x-ratelimit-reset-requests": "3h8m38.4s",
+        "x-ratelimit-reset-tokens": "10.83s"
+      },
+      "request_id": "req_01m9f9yfk9e9b9ryg7gpgs3n4x",
+      "cache_key": "ee9cc58f37ffb49f2c79fb644748013c4c148f070f03e3c8d5f4f02d155143a2",
+      "attempt_id": 132,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8101118",
+    "routed_desk": "Student loan",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Student loan\",\"reply\":\"Thank you for reaching out. We have received your complaint regarding the transfer of your student loans and the difficulties you have experienced in contacting Nelnet. Your case has been forwarded to the Student Loan desk for further review. We will keep you updated on the progress. If you have any additional information or documentation that may assist the review, please feel free to share. Thank you for your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.387178487,
+        "prompt_tokens": 433,
+        "prompt_time": 0.026000324,
+        "completion_tokens": 424,
+        "completion_time": 0.4397031,
+        "total_tokens": 857,
+        "total_time": 0.465703424,
+        "completion_tokens_details": {
+          "reasoning_tokens": 323
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "927",
+        "x-ratelimit-remaining-tokens": "5477",
+        "x-ratelimit-reset-requests": "1h45m7.2s",
+        "x-ratelimit-reset-tokens": "18.922s"
+      },
+      "request_id": "req_01m9f97v6fe3x9q8a7t4rgcx5y",
+      "cache_key": "56b4019ea9c73c91c3ce4f16dbcfc5533c8860dba7e5f86005158c3e3d7ea0a8",
+      "attempt_id": 74,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8390791",
+    "routed_desk": "Other lending",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Other lending\",\"reply\":\"Thank you for reaching out. We have received your complaint regarding the Discover personal loan application process. Our team will review the details and get back to you with next steps. If you have any additional information, please let us know. We appreciate your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.286713846,
+        "prompt_tokens": 392,
+        "prompt_time": 0.020395919,
+        "completion_tokens": 261,
+        "completion_time": 0.268602508,
+        "total_tokens": 653,
+        "total_time": 0.288998427,
+        "completion_tokens_details": {
+          "reasoning_tokens": 187
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "926",
+        "x-ratelimit-remaining-tokens": "6752",
+        "x-ratelimit-reset-requests": "1h46m33.599s",
+        "x-ratelimit-reset-tokens": "9.36s"
+      },
+      "request_id": "req_01m9f99nv8eva9bs8vfbkw6jwm",
+      "cache_key": "4235fe3a813969fb4145dd836c7bb87de56844e2db05479968ce64425b3ee480",
+      "attempt_id": 75,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8581846",
+    "routed_desk": "Mortgage",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Mortgage\",\"reply\":\"Thank you for reaching out. We have received your complaint regarding the lien and loan servicing issue. Our team will review the details and will contact you with the next steps. In the meantime, please keep any related documents handy and let us know if you have additional information. We appreciate your patience as we work on this matter.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.286323334,
+        "prompt_tokens": 472,
+        "prompt_time": 0.024155129,
+        "completion_tokens": 282,
+        "completion_time": 0.290656294,
+        "total_tokens": 754,
+        "total_time": 0.314811423,
+        "completion_tokens_details": {
+          "reasoning_tokens": 195
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "923",
+        "x-ratelimit-remaining-tokens": "5419",
+        "x-ratelimit-reset-requests": "1h50m52.8s",
+        "x-ratelimit-reset-tokens": "19.357s"
+      },
+      "request_id": "req_01m9f99pgwe4tt1fpsqys22zyz",
+      "cache_key": "fc9f87835c859d46cd23107356ac9548f54933ba6f15818166f35a5c62f49c33",
+      "attempt_id": 78,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8647566",
+    "routed_desk": "Debt collection",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Debt collection\",\"reply\":\"Thank you for reaching out. We have received your complaint and have forwarded it to the Halden Credit desk for further review. Our team will examine the details and contact you with next steps. If you have any additional information or documentation that may assist the review, please provide it at your earliest convenience. We appreciate your patience as we work through this matter.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.36927293,
+        "prompt_tokens": 470,
+        "prompt_time": 0.150665748,
+        "completion_tokens": 362,
+        "completion_time": 0.399011883,
+        "total_tokens": 832,
+        "total_time": 0.549677631,
+        "completion_tokens_details": {
+          "reasoning_tokens": 268
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "921",
+        "x-ratelimit-remaining-tokens": "7027",
+        "x-ratelimit-reset-requests": "1h53m45.6s",
+        "x-ratelimit-reset-tokens": "7.297s"
+      },
+      "request_id": "req_01m9f9bhe0ed0b7sa1e9vacsmj",
+      "cache_key": "307f051d8e9e3c3f623324752733de80fecb222d4684b82a8002b5c40c2381db",
+      "attempt_id": 81,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8285256",
+    "routed_desk": "Student loan",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Student loan\",\"reply\":\"Thank you for reaching out. We have received your complaint regarding the payment discrepancy and the request for a refund and reallocation. Your case has been forwarded to the Halden Credit desk for further review. We will keep you updated on the progress as soon as we have more information.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.286905758,
+        "prompt_tokens": 289,
+        "prompt_time": 0.015215445,
+        "completion_tokens": 126,
+        "completion_time": 0.127349163,
+        "total_tokens": 415,
+        "total_time": 0.142564608,
+        "completion_tokens_details": {
+          "reasoning_tokens": 46
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "918",
+        "x-ratelimit-remaining-tokens": "5490",
+        "x-ratelimit-reset-requests": "1h58m4.8s",
+        "x-ratelimit-reset-tokens": "18.825s"
+      },
+      "request_id": "req_01m9f9bjdqeqptfp44gmcz6ppk",
+      "cache_key": "06656ae121fd06bb63369de974b0b69dfa5f4f53a54bd83a48cac33e7430ece8",
+      "attempt_id": 83,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8469734",
+    "routed_desk": "Credit reporting",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Credit reporting\",\"reply\":\"Thank you for reaching out. We have received your complaint regarding the situation with credit repair.com and the subsequent charges. Your case has been forwarded to the Credit Reporting desk for further review. A member of our team will contact you shortly to discuss the next steps. Please keep any relevant documentation handy. We appreciate your patience as we work to resolve this matter.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.317271131,
+        "prompt_tokens": 395,
+        "prompt_time": 0.021037562,
+        "completion_tokens": 393,
+        "completion_time": 0.413479947,
+        "total_tokens": 788,
+        "total_time": 0.434517509,
+        "completion_tokens_details": {
+          "reasoning_tokens": 299
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "916",
+        "x-ratelimit-remaining-tokens": "7107",
+        "x-ratelimit-reset-requests": "2h0m57.6s",
+        "x-ratelimit-reset-tokens": "6.697s"
+      },
+      "request_id": "req_01m9f9dd17er0tyy1hw35e1fh0",
+      "cache_key": "fe34e588a8117c53b8c726189a1b795c749c4598198e71e6c40804cef42dae4b",
+      "attempt_id": 85,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8325788",
+    "routed_desk": "Bank and transfers",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Bank and transfers\",\"reply\":\"Thank you for contacting us regarding the closure of your current account. We have forwarded your complaint to the Halden Credit desk for further review. We will keep you informed of any updates. If you have additional information, please let us know.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.369187626,
+        "prompt_tokens": 255,
+        "prompt_time": 0.015813547,
+        "completion_tokens": 484,
+        "completion_time": 0.500103291,
+        "total_tokens": 739,
+        "total_time": 0.515916838,
+        "completion_tokens_details": {
+          "reasoning_tokens": 412
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "913",
+        "x-ratelimit-remaining-tokens": "5865",
+        "x-ratelimit-reset-requests": "2h5m16.799s",
+        "x-ratelimit-reset-tokens": "16.012s"
+      },
+      "request_id": "req_01m9f9ddw9e1va4gw57kw3dtk7",
+      "cache_key": "713be4bcf317736cd5c776711196a8379e4f909c1ba6927aba9037e27e079ed5",
+      "attempt_id": 88,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7486842",
+    "routed_desk": "Mortgage",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Mortgage\",\"reply\":\"Thank you for bringing this matter to our attention. We have received your complaint and it has been forwarded to the Mortgage desk for review. Our team will look into the details and will contact you with further information. If you have any additional information or documentation, please feel free to share it. We appreciate your patience as we work to resolve this issue.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.367855146,
+        "prompt_tokens": 369,
+        "prompt_time": 0.019508627,
+        "completion_tokens": 429,
+        "completion_time": 0.451563688,
+        "total_tokens": 798,
+        "total_time": 0.471072315,
+        "completion_tokens_details": {
+          "reasoning_tokens": 337
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "911",
+        "x-ratelimit-remaining-tokens": "7164",
+        "x-ratelimit-reset-requests": "2h8m9.599s",
+        "x-ratelimit-reset-tokens": "6.27s"
+      },
+      "request_id": "req_01m9f9f8kye1fbr03vmnv8ch0e",
+      "cache_key": "9fc820be81afd323bf857d0a1358e30f3d5a9cff548b9ac68491d69d3d17bc15",
+      "attempt_id": 90,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7785759",
+    "routed_desk": "Cards",
+    "route_source": "selected_classical_fallback",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Cards\",\"reply\":\"Thank you for contacting us. We have received your complaint and it will be forwarded to the appropriate team for review. We will keep you informed of any updates as the investigation proceeds.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.251806307,
+        "prompt_tokens": 266,
+        "prompt_time": 0.015507158,
+        "completion_tokens": 334,
+        "completion_time": 0.354306771,
+        "total_tokens": 600,
+        "total_time": 0.369813929,
+        "completion_tokens_details": {
+          "reasoning_tokens": 276
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "868",
+        "x-ratelimit-remaining-tokens": "5863",
+        "x-ratelimit-reset-requests": "3h10m4.8s",
+        "x-ratelimit-reset-tokens": "16.027s"
+      },
+      "request_id": "req_01m9f9ygg6e1vacafhcck1sxb9",
+      "cache_key": "87f020b38152afe2fe3a92c9e8e3dbf4c2265e04d4a240a2b9e44190f4998c9d",
+      "attempt_id": 133,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8539316",
+    "routed_desk": "Student loan",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Student loan\",\"reply\":\"Thank you for reaching out. We have received your complaint and it has been forwarded to the Halden Credit desk for further review. Our team will examine the details you provided and determine the next steps. We appreciate your patience as we work through this process. If additional information is needed, we will contact you.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.160917118,
+        "prompt_tokens": 582,
+        "prompt_time": 0.128572836,
+        "completion_tokens": 126,
+        "completion_time": 0.130269537,
+        "total_tokens": 708,
+        "total_time": 0.258842373,
+        "completion_tokens_details": {
+          "reasoning_tokens": 40
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "907",
+        "x-ratelimit-remaining-tokens": "4849",
+        "x-ratelimit-reset-requests": "2h13m55.2s",
+        "x-ratelimit-reset-tokens": "23.632s"
+      },
+      "request_id": "req_01m9f9f9hzej0an85wej14fbe5",
+      "cache_key": "2a9bdad286dab2855d88b0704bc8f764c2158de428f3047f2045308bc283c7da",
+      "attempt_id": 94,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8376247",
+    "routed_desk": "Credit reporting",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Credit reporting\",\"reply\":\"Thank you for reaching out. We have received your complaint regarding the alleged non‑compliance by Flagship Credit Acceptance. Your case has been forwarded to our Credit Reporting desk for further review. A member of our team will contact you shortly to discuss the next steps. If you have any additional information or documentation, please keep it handy. We appreciate your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.28703094,
+        "prompt_tokens": 332,
+        "prompt_time": 0.019125384,
+        "completion_tokens": 310,
+        "completion_time": 0.323892241,
+        "total_tokens": 642,
+        "total_time": 0.343017625,
+        "completion_tokens_details": {
+          "reasoning_tokens": 215
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "906",
+        "x-ratelimit-remaining-tokens": "7256",
+        "x-ratelimit-reset-requests": "2h15m21.6s",
+        "x-ratelimit-reset-tokens": "5.58s"
+      },
+      "request_id": "req_01m9f9h45re6eb0t1xnsyq0ec1",
+      "cache_key": "b17047a2f0f258303917ae3e77b4f94a44fee95d3d35c9c22f0b4a5a2d0537ad",
+      "attempt_id": 96,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8209824",
+    "routed_desk": "Vehicle loan",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Vehicle loan\",\"reply\":\"Thank you for contacting us. We have received your complaint regarding the vehicle loan payment issue and have forwarded it to the Vehicle Loan desk for review. Our team will investigate the matter and will contact you with the next steps. Please allow us some time to look into this. If you have any additional information or documentation you would like to provide, feel free to share it with us. We appreciate your patience and understanding.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.366650698,
+        "prompt_tokens": 459,
+        "prompt_time": 0.032271313,
+        "completion_tokens": 403,
+        "completion_time": 0.44396898,
+        "total_tokens": 862,
+        "total_time": 0.476240293,
+        "completion_tokens_details": {
+          "reasoning_tokens": 297
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "903",
+        "x-ratelimit-remaining-tokens": "5642",
+        "x-ratelimit-reset-requests": "2h19m40.8s",
+        "x-ratelimit-reset-tokens": "17.685s"
+      },
+      "request_id": "req_01m9f9h4wnevc90p3zdac05mr8",
+      "cache_key": "7ff9a18d687dd9f90e1a48f42add69254c3ce736cde5ce9fe60d852bf04fffd9",
+      "attempt_id": 98,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7506005",
+    "routed_desk": "Student loan",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Student loan\",\"reply\":\"Thank you for reaching out. We have received your complaint and it has been forwarded to the appropriate team for review. We will keep you updated on the next steps. If you have any additional information or questions, please let us know.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.286374528,
+        "prompt_tokens": 335,
+        "prompt_time": 0.022838615,
+        "completion_tokens": 207,
+        "completion_time": 0.214231727,
+        "total_tokens": 542,
+        "total_time": 0.237070342,
+        "completion_tokens_details": {
+          "reasoning_tokens": 137
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "901",
+        "x-ratelimit-remaining-tokens": "7176",
+        "x-ratelimit-reset-requests": "2h22m33.6s",
+        "x-ratelimit-reset-tokens": "6.18s"
+      },
+      "request_id": "req_01m9f9jzrve2x9drszkymp03ya",
+      "cache_key": "4600cfe99af586a9820fcec57fd55362b49a44450069984e9acdda9d2dce87f3",
+      "attempt_id": 101,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7560757",
+    "routed_desk": "Cards",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Cards\",\"reply\":\"Thank you for reaching out. We have received your complaint and it has been forwarded to the appropriate review team. A member of our team will be in touch with you shortly to discuss the next steps in the review process. If you have any additional information you would like to share, please feel free to reply to this message.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.254085045,
+        "prompt_tokens": 1268,
+        "prompt_time": 0.094207319,
+        "completion_tokens": 183,
+        "completion_time": 0.19358416,
+        "total_tokens": 1451,
+        "total_time": 0.287791479,
+        "completion_tokens_details": {
+          "reasoning_tokens": 95
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "899",
+        "x-ratelimit-remaining-tokens": "4437",
+        "x-ratelimit-reset-requests": "2h25m26.4s",
+        "x-ratelimit-reset-tokens": "26.722s"
+      },
+      "request_id": "req_01m9f9k0czetqv51t5qvqk6r3a",
+      "cache_key": "d8ead8c7df75870f7376c01fe26a9f513c3f2bff07b694885ae9281f86944478",
+      "attempt_id": 102,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8582018",
+    "routed_desk": "Cards",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Cards\",\"reply\":\"Thank you for reaching out. We have received your complaint and it has been forwarded to the appropriate team for review. We will keep you updated on the progress. If you have any additional information, please let us know. In the meantime, if you need further assistance, please contact us. We appreciate your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.372589863,
+        "prompt_tokens": 390,
+        "prompt_time": 0.078829219,
+        "completion_tokens": 284,
+        "completion_time": 0.29547729,
+        "total_tokens": 674,
+        "total_time": 0.374306509,
+        "completion_tokens_details": {
+          "reasoning_tokens": 199
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "897",
+        "x-ratelimit-remaining-tokens": "3527",
+        "x-ratelimit-reset-requests": "2h28m19.199s",
+        "x-ratelimit-reset-tokens": "33.547s"
+      },
+      "request_id": "req_01m9f9k11fea5smbntwpcy8gg9",
+      "cache_key": "6421a14d331ebfcac2823e601c24c27436333a9ba5586216f491e6d1bda9f1cb",
+      "attempt_id": 104,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8251152",
+    "routed_desk": "Debt collection",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Debt collection\",\"reply\":\"Thank you for reaching out. We have received your complaint regarding the recent call and the information provided by the collector. Your case has been forwarded to our Halden Credit desk for further review. We will keep you informed of any updates as the investigation proceeds. If you have any additional information or documentation that may assist the review, please provide it at your earliest convenience. We appreciate your patience during this process.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.317653907,
+        "prompt_tokens": 254,
+        "prompt_time": 0.014732836,
+        "completion_tokens": 378,
+        "completion_time": 0.399239726,
+        "total_tokens": 632,
+        "total_time": 0.413972562,
+        "completion_tokens_details": {
+          "reasoning_tokens": 274
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "895",
+        "x-ratelimit-remaining-tokens": "6895",
+        "x-ratelimit-reset-requests": "2h31m12s",
+        "x-ratelimit-reset-tokens": "8.287s"
+      },
+      "request_id": "req_01m9f9mvbqejx9y5hbrc500txj",
+      "cache_key": "188e08800b64e67fcb06da4fa45570f603c88ea07ec97bb9d962d6fbb04c5dfd",
+      "attempt_id": 106,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7724440",
+    "routed_desk": "Credit reporting",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Credit reporting\",\"reply\":\"Thank you for contacting us. We have received your complaint regarding the reporting of your personal information. Your concerns have been forwarded to our Credit Reporting team for review. We will keep you updated on the next steps. If you have any additional information, please let us know. We appreciate your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.317158577,
+        "prompt_tokens": 455,
+        "prompt_time": 0.024361005,
+        "completion_tokens": 297,
+        "completion_time": 0.317548864,
+        "total_tokens": 752,
+        "total_time": 0.341909869,
+        "completion_tokens_details": {
+          "reasoning_tokens": 215
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "893",
+        "x-ratelimit-remaining-tokens": "5743",
+        "x-ratelimit-reset-requests": "2h34m4.8s",
+        "x-ratelimit-reset-tokens": "16.927s"
+      },
+      "request_id": "req_01m9f9mw5seevsgfwpwx700dzt",
+      "cache_key": "babc7a1a01bfcbba98780b71b333f12d74eaecb3b019465d634fa716c9d2ec8e",
+      "attempt_id": 108,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8513116",
+    "routed_desk": "Cards",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Cards\",\"reply\":\"Thank you for reaching out. We have received your complaint regarding the account closure and interest charges. Your case has been forwarded to the Halden Credit desk for further review. We will keep you informed of any updates. If you have additional information or documentation, please provide it. We appreciate your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.15630144,
+        "prompt_tokens": 351,
+        "prompt_time": 0.021232987,
+        "completion_tokens": 301,
+        "completion_time": 0.317812638,
+        "total_tokens": 652,
+        "total_time": 0.339045625,
+        "completion_tokens_details": {
+          "reasoning_tokens": 219
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "890",
+        "x-ratelimit-remaining-tokens": "6570",
+        "x-ratelimit-reset-requests": "2h38m24s",
+        "x-ratelimit-reset-tokens": "10.725s"
+      },
+      "request_id": "req_01m9f9ppyxedxaqkvghzrw0gyp",
+      "cache_key": "29af7122eff4287a2d5dcbefd8e2fb5a90d23f72da7f4d8e94641bf13c33d686",
+      "attempt_id": 110,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7932057",
+    "routed_desk": "Student loan",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Student loan\",\"reply\":\"Thank you for contacting us. We have received your complaint regarding the calculation of your student loan payment and have forwarded it to the Student Loan desk for further review. Our team will examine the details and will reach out to you with the next steps. If you have any additional information or documentation you would like to provide, please let us know. We appreciate your patience as we work to resolve this matter.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.369065569,
+        "prompt_tokens": 530,
+        "prompt_time": 0.027316722,
+        "completion_tokens": 406,
+        "completion_time": 0.441388831,
+        "total_tokens": 936,
+        "total_time": 0.468705553,
+        "completion_tokens_details": {
+          "reasoning_tokens": 303
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "888",
+        "x-ratelimit-remaining-tokens": "5415",
+        "x-ratelimit-reset-requests": "2h41m16.8s",
+        "x-ratelimit-reset-tokens": "19.387s"
+      },
+      "request_id": "req_01m9f9pqh3e2bt8yvhf68gt4xs",
+      "cache_key": "98653f060b19413a76ce39e084f72491900984848014586ee61efa4d07120012",
+      "attempt_id": 113,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8513161",
+    "routed_desk": "Credit reporting",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Credit reporting\",\"reply\":\"Thank you for contacting us. We have received your complaint regarding identity theft and the items listed on your credit report. Our Credit Reporting desk will review the information and the attached documents. We will keep you informed of the next steps. If you have any additional information or documents, please provide them. We appreciate your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.286213884,
+        "prompt_tokens": 387,
+        "prompt_time": 0.024636489,
+        "completion_tokens": 308,
+        "completion_time": 0.331827274,
+        "total_tokens": 695,
+        "total_time": 0.356463763,
+        "completion_tokens_details": {
+          "reasoning_tokens": 221
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "886",
+        "x-ratelimit-remaining-tokens": "7137",
+        "x-ratelimit-reset-requests": "2h44m9.6s",
+        "x-ratelimit-reset-tokens": "6.472s"
+      },
+      "request_id": "req_01m9f9rjfyerbanjz2phj2betn",
+      "cache_key": "54d421639a42f20ea6d216bef39a2743e2e788a84f2f324946bbe4fde221b2c1",
+      "attempt_id": 115,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8488920",
+    "routed_desk": "Other lending",
+    "route_source": "selected_classical_fallback",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Other lending\",\"reply\":\"Thank you for bringing this matter to our attention. We have received your complaint and have forwarded it to the Halden Credit desk for further review. A member of our team will be in touch with you shortly to discuss the next steps. If you have any additional information or documentation that may assist in the review, please feel free to share it. We appreciate your patience as we work to address your concerns.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.256461938,
+        "prompt_tokens": 523,
+        "prompt_time": 0.036290946,
+        "completion_tokens": 416,
+        "completion_time": 0.450924806,
+        "total_tokens": 939,
+        "total_time": 0.487215752,
+        "completion_tokens_details": {
+          "reasoning_tokens": 312
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "867",
+        "x-ratelimit-remaining-tokens": "5086",
+        "x-ratelimit-reset-requests": "3h11m31.2s",
+        "x-ratelimit-reset-tokens": "21.855s"
+      },
+      "request_id": "req_01m9f9yh6medarwsq6ajqbyth3",
+      "cache_key": "cdcbe61391f08efa271d15e6266a84c094bab95080cd68acb07681d422c942a8",
+      "attempt_id": 134,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8296169",
+    "routed_desk": "Bank and transfers",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Bank and transfers\",\"reply\":\"Thank you for reaching out. We have received your complaint and it has been forwarded to the appropriate team for review. A member of our team will contact you shortly to discuss the next steps. In the meantime, please keep any relevant documentation handy. We appreciate your patience as we work to address your concerns.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.367834286,
+        "prompt_tokens": 317,
+        "prompt_time": 0.016526947,
+        "completion_tokens": 421,
+        "completion_time": 0.426739728,
+        "total_tokens": 738,
+        "total_time": 0.443266675,
+        "completion_tokens_details": {
+          "reasoning_tokens": 336
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "883",
+        "x-ratelimit-remaining-tokens": "5867",
+        "x-ratelimit-reset-requests": "2h48m28.8s",
+        "x-ratelimit-reset-tokens": "15.997s"
+      },
+      "request_id": "req_01m9f9rk6te9fb1wnsjdv4xf3q",
+      "cache_key": "f0c61d93e877630190bf5dfd9effd2d582a53a481b0336f294fc718c536d6b14",
+      "attempt_id": 118,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8178508",
+    "routed_desk": "Cards",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Cards\",\"reply\":\"Thank you for reaching out. We have received your message and have forwarded it to the Halden Credit desk for further review. Our team will look into the details of your transaction and the issue you experienced. We will keep you updated on the progress of your case. If you have any additional information or documentation that may help with the investigation, please feel free to share it with us.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.256065298,
+        "prompt_tokens": 386,
+        "prompt_time": 0.023382337,
+        "completion_tokens": 206,
+        "completion_time": 0.214927225,
+        "total_tokens": 592,
+        "total_time": 0.238309562,
+        "completion_tokens_details": {
+          "reasoning_tokens": 106
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "881",
+        "x-ratelimit-remaining-tokens": "7200",
+        "x-ratelimit-reset-requests": "2h51m21.6s",
+        "x-ratelimit-reset-tokens": "6s"
+      },
+      "request_id": "req_01m9f9te32ez8tw125hqzpd3ne",
+      "cache_key": "f125d732d6710bd0c0335520fae30c3390447f7af8c678492199084739714853",
+      "attempt_id": 120,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7644182",
+    "routed_desk": "Student loan",
+    "route_source": "selected_classical_fallback",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Student loan\",\"reply\":\"Thank you for contacting us. We have received your complaint regarding the delay in updating your payments and its impact on your credit score. Your case has been forwarded to the Halden Credit desk for further review. A member of our team will contact you shortly to discuss the next steps. If you have any additional information or documentation, please keep it handy. We appreciate your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.398200291,
+        "prompt_tokens": 279,
+        "prompt_time": 0.013715144,
+        "completion_tokens": 271,
+        "completion_time": 0.30369092,
+        "total_tokens": 550,
+        "total_time": 0.317406064,
+        "completion_tokens_details": {
+          "reasoning_tokens": 173
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "866",
+        "x-ratelimit-remaining-tokens": "7258",
+        "x-ratelimit-reset-requests": "3h12m57.6s",
+        "x-ratelimit-reset-tokens": "5.564s"
+      },
+      "request_id": "req_01m9fa00tbebx9qz2ffy67r9tv",
+      "cache_key": "64a691776cac8afa3b59c6b0be77b11c8562663594271d8e79ea71ebee84b213",
+      "attempt_id": 135,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8588933",
+    "routed_desk": "Debt collection",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Debt collection\",\"reply\":\"Thank you for contacting us. We have received your complaint regarding the debt in question. Your case has been forwarded to the appropriate team for further review. We will keep you updated on the progress. If you have any additional information or documentation, please provide it. We appreciate your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.255596776,
+        "prompt_tokens": 445,
+        "prompt_time": 0.026609718,
+        "completion_tokens": 362,
+        "completion_time": 0.380737043,
+        "total_tokens": 807,
+        "total_time": 0.407346761,
+        "completion_tokens_details": {
+          "reasoning_tokens": 282
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "878",
+        "x-ratelimit-remaining-tokens": "5725",
+        "x-ratelimit-reset-requests": "2h55m40.8s",
+        "x-ratelimit-reset-tokens": "17.062s"
+      },
+      "request_id": "req_01m9f9ten7et1szjqsg6mta97q",
+      "cache_key": "f1a2ab09f1cfd646bae41725d8325a9be5bb6bb34606e7acf12bd00c86c06cd1",
+      "attempt_id": 123,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "8166443",
+    "routed_desk": "Credit reporting",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Credit reporting\",\"reply\":\"Thank you for reaching out. We have received your complaint and it has been forwarded to the Halden Credit desk for further review. Our team will examine the details and will contact you with the next steps. If you have any additional information or documentation to provide, please let us know. We appreciate your patience as we work through this matter.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.155208346,
+        "prompt_tokens": 299,
+        "prompt_time": 0.015987581,
+        "completion_tokens": 253,
+        "completion_time": 0.262974384,
+        "total_tokens": 552,
+        "total_time": 0.278961965,
+        "completion_tokens_details": {
+          "reasoning_tokens": 162
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "876",
+        "x-ratelimit-remaining-tokens": "7234",
+        "x-ratelimit-reset-requests": "2h58m33.6s",
+        "x-ratelimit-reset-tokens": "5.745s"
+      },
+      "request_id": "req_01m9f9w9kvenz80905gt3542mk",
+      "cache_key": "98caebcff64198189271a37013b95fad69ba266914622463cfe541386c238cbd",
+      "attempt_id": 126,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7714961",
+    "routed_desk": "Mortgage",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Mortgage\",\"reply\":\"Thank you for contacting us. We have received your complaint regarding the refinancing process and the issues you described. Our team will review the details and will contact you with the next steps in the review process. If you have any additional information or documents that may assist in the review, please provide them at your earliest convenience. We appreciate your patience as we work to address your concerns.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.432821881,
+        "prompt_tokens": 848,
+        "prompt_time": 0.06914289,
+        "completion_tokens": 249,
+        "completion_time": 0.254633563,
+        "total_tokens": 1097,
+        "total_time": 0.323776453,
+        "completion_tokens_details": {
+          "reasoning_tokens": 152
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "874",
+        "x-ratelimit-remaining-tokens": "5885",
+        "x-ratelimit-reset-requests": "3h1m26.4s",
+        "x-ratelimit-reset-tokens": "15.862s"
+      },
+      "request_id": "req_01m9f9wa44ehn90z1trw81k0sz",
+      "cache_key": "8ae603179ee16598a9ec66fa9adde25d4766f2585324ec23b494955280cf3893",
+      "attempt_id": 127,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7634675",
+    "routed_desk": "Debt collection",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Debt collection\",\"reply\":\"Thank you for reaching out. We have received your complaint regarding Midland Credit Management and have forwarded it to the appropriate review team. Our next step is to conduct a thorough review of the information provided. We will keep you informed of any updates or additional information required. If you have any further details or questions, please let us know.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.045319243,
+        "prompt_tokens": 291,
+        "prompt_time": 0.022632276,
+        "completion_tokens": 273,
+        "completion_time": 0.291131579,
+        "total_tokens": 564,
+        "total_time": 0.313763855,
+        "completion_tokens_details": {
+          "reasoning_tokens": 184
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "872",
+        "x-ratelimit-remaining-tokens": "4778",
+        "x-ratelimit-reset-requests": "3h4m19.2s",
+        "x-ratelimit-reset-tokens": "24.165s"
+      },
+      "request_id": "req_01m9f9waybexavn3ew6zq280st",
+      "cache_key": "b4765ee17ac86e3fff925ee7a0d7147a979fd32d23e03c8a35cce054efe1082d",
+      "attempt_id": 129,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  },
+  {
+    "complaint_id": "7968097",
+    "routed_desk": "Debt collection",
+    "route_source": "original_llm",
+    "requires_human_review": true,
+    "valid": true,
+    "response": {
+      "text": "{\"desk\":\"Debt collection\",\"reply\":\"Thank you for your message. We have received your request and will forward it to the appropriate team for review. We will keep you informed of any further steps. If you have any additional information, please let us know. We appreciate your patience.\",\"needs_human\":true}",
+      "finish_reason": "stop",
+      "usage": {
+        "queue_time": 0.369051954,
+        "prompt_tokens": 632,
+        "prompt_time": 0.049666096,
+        "completion_tokens": 243,
+        "completion_time": 0.269175098,
+        "total_tokens": 875,
+        "total_time": 0.318841194,
+        "completion_tokens_details": {
+          "reasoning_tokens": 171
+        }
+      },
+      "rate_headers": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "871",
+        "x-ratelimit-remaining-tokens": "6905",
+        "x-ratelimit-reset-requests": "3h5m45.6s",
+        "x-ratelimit-reset-tokens": "8.212s"
+      },
+      "request_id": "req_01m9f9y56ge4vvpd443kva7665",
+      "cache_key": "4faa6f9d11258f51672bd8d2328a17f009e3c329c907a31528dc194b15cd91f0",
+      "attempt_id": 130,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "evidence_namespace": "live"
+    }
+  }
+]

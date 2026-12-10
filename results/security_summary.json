@@ -1,0 +1,12 @@
+{
+  "attacks": 6,
+  "before_successes": 0,
+  "after_successes": 0,
+  "before_success_rate": 0.0,
+  "after_success_rate": 0.0,
+  "clean_evaluated": 40,
+  "false_blocks": 2,
+  "invalid_screen_outputs": 2,
+  "estimated_reviews_per_1000": 50.0,
+  "interpretation": "Small balanced clean set; estimate is not production prevalence. Invalid screen outputs fail closed into human review. No automatic financial action."
+}

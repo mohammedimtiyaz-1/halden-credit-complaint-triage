@@ -1,0 +1,10 @@
+{
+  "learner_id_sha256": "26c6954bc8571ca570c8182b1b5e1daf731196a00120f8137ce78c19171636db",
+  "confirmation_source": "User instruction on 2026-12-10: use obvious IDs; Moodle ID selected as an assumption, NOT programme-confirmed",
+  "confirmation_date": "2026-12-10",
+  "assigned_tier": null,
+  "target_tier": "A",
+  "script_sha256": "89c1cf5271abe6aec6a1d92dcbc6393d3b2f0f7767148b5e48e3decee912b58d",
+  "pool_sha256": "16914bb34a716836ceb47dec8447b3693c6e18209b43b1027d7935090f5bef7d",
+  "eval_sha256": "c5b9404a3f5a98d4f8bd0e66e25f14d0d30de7e3e2776fdfc2414749d310e6cc"
+}

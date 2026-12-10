@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "environment": "fresh Python 3.12 venv from requirements.lock",
+  "baseline_selected_grouped_metrics_match": true
+}

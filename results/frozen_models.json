@@ -1,0 +1,7 @@
+{
+  "router": "groq",
+  "screen": "groq",
+  "models": {
+    "groq": "openai/gpt-oss-20b"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "training_scope": "selected model trained on 80%; not refit on all sample",
+  "held_out": {
+    "accuracy": 0.832,
+    "macro_f1": 0.7366887853700775,
+    "misroutes_per_1000": 168.00000000000003
+  },
+  "later_window": {
+    "accuracy": 0.8405,
+    "macro_f1": 0.763905315805985,
+    "misroutes_per_1000": 159.49999999999997
+  },
+  "held_out_median_length": 775.5,
+  "drift_median_length": 965.0,
+  "held_out_mix": {
+    "Credit reporting": 0.60425,
+    "Debt collection": 0.1095,
+    "Bank and transfers": 0.09875,
+    "Cards": 0.09,
+    "Mortgage": 0.03325,
+    "Student loan": 0.03075,
+    "Vehicle loan": 0.01875,
+    "Other lending": 0.01475
+  },
+  "drift_mix": {
+    "Credit reporting": 0.5355,
+    "Bank and transfers": 0.144,
+    "Debt collection": 0.135,
+    "Cards": 0.0965,
+    "Mortgage": 0.027,
+    "Vehicle loan": 0.0245,
+    "Other lending": 0.024,
+    "Student loan": 0.0135
+  }
+}

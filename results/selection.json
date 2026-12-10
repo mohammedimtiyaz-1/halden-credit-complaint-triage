@@ -1,0 +1,14 @@
+{
+  "winner": "balanced",
+  "selection_metric": "inner-validation macro_f1",
+  "held_out": {
+    "accuracy": 0.832,
+    "macro_f1": 0.7366887853700775,
+    "misroutes_per_1000": 168.00000000000003
+  },
+  "config": {
+    "max_ngram": 1,
+    "class_weight": "balanced",
+    "C": 1.0
+  }
+}

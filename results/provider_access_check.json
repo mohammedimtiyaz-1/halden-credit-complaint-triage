@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-12-08",
+  "provider": "groq",
+  "operation": "GET /openai/v1/models",
+  "generation_calls_used": 0,
+  "selected_model": "openai/gpt-oss-20b",
+  "selected_model_available": true,
+  "available_models": [
+    "meta-llama/llama-prompt-guard-2-22m",
+    "canopylabs/orpheus-v1-english",
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-safeguard-20b",
+    "openai/gpt-oss-20b",
+    "qwen/qwen3.8-27b",
+    "whisper-large-v3",
+    "allam-2-7b",
+    "meta-llama/llama-prompt-guard-2-86m",
+    "whisper-large-v3-turbo",
+    "canopylabs/orpheus-arabic-saudi"
+  ]
+}

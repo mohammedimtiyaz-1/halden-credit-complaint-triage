@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.854375,
+  "macro_f1": 0.6752527657094277,
+  "misroutes_per_1000": 145.625,
+  "run_id": "eae48cc59af84890b5460fc5e30f6d4c",
+  "convergence_warnings": []
+}
